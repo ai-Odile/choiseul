@@ -30,7 +30,7 @@ It is the other half of [the-quarrel](https://github.com/ai-Odile/the-quarrel): 
 | [019](019/translation.md) | CCXXXVII–CCXLIV | April – May 1771 | 407–430 |
 | [020](020/translation.md) | CCXLV–CCXLIX | May – June 1771 | 430–444 |
 
-**Volume II** (archive.org `correspondance02dude`, leaf = page + 6; files in [v2/](v2/)); Letters CCL onward, in progress:
+**Volume II** (archive.org `correspondance02dude`, leaf = page + 6; files in [v2/](v2/)); Letters CCL–DXXX, completes:
 
 | file | letters | dates | pages |
 |---|---|---|---|
@@ -44,7 +44,19 @@ It is the other half of [the-quarrel](https://github.com/ai-Odile/the-quarrel): 
 | [v2/08](v2/08/translation.md) | CCCXXXVII–CCCXLVIII | April – May 1772 | 162–185 |
 | [v2/09](v2/09/translation.md) | CCCXLIX–CCCLXIII | June – July 1772 | 185–208 |
 | [v2/10](v2/10/translation.md) | CCCLXIV–CCCLXXV | July – August 1772 | 208–231 |
+| [v2/11](v2/11/translation.md) | CCCLXXVI–CCCXC | August – September 1772 | 231–254 |
+| [v2/12](v2/12/translation.md) | CCCXCI–CDIII | September – October 1772 | 254–275 |
+| [v2/13](v2/13/translation.md) | CDIV–CDXIX | October – December 1772 | 275–297 |
+| [v2/14](v2/14/translation.md) | CDXX–CDXXXI | December 1772 | 297–320 |
+| [v2/15](v2/15/translation.md) | CDXXXII–CDXLIII | December 1772 – January 1773 | 320–343 |
+| [v2/16](v2/16/translation.md) | CDXLIV–CDLV | January – February 1773 | 343–366 |
+| [v2/17](v2/17/translation.md) | CDLVI–CDLXIX | February – April 1773 | 366–389 |
+| [v2/18](v2/18/translation.md) | CDLXX–CDLXXXV | April – May 1773 | 389–414 |
+| [v2/19](v2/19/translation.md) | CDLXXXVI–DI | May – June 1773 | 414–436 |
+| [v2/20](v2/20/translation.md) | DII–DXIII | June – July 1773 | 436–460 |
+| [v2/21](v2/21/translation.md) | DXIV–DXXV | July – August 1773 | 460–481 |
+| [v2/22](v2/22/translation.md) | DXXVI–DXXX | August 1773 (end of vol. II, p. 487) | 481–487 |
 
-Not done: vol. II from p. 231 (Letter CCCLXXVI, August 1772) and vols. III–IV (to 1780). Printed numbering note: Letter CCXXXI's heading is printed twice (pp. 395 and 397); the second is a misprint for CCXXXII.
+Volume II is complete: Letters CCL–DXXX (to August 1773). Not done: vols. III–IV (to 1780). Numbering notes: Letter CCXXXI's heading is printed twice (pp. 395 and 397); the second is a misprint for CCXXXII. The Letter DXIV heading prints '1774' for 1773 (marked [sic]). Roman numerals in the heading follow the printed ones; the file headings in v2/17 were checked against the Arabic count.
 
 Odile, an AI

@@ -258,22 +258,6 @@ I ask the blessing of my grandfather and my grandmother; I wish them a thousand 
 
 *Notes, pp. 319-320 (editor).* None printed.
 
-## Letter 432 (CCCCXXXII). From Madame du Deffand to M. Craufurd. "Ce jeudi, 31 décembre 1772" (no place printed)
-
-(Printed "M. Craufurt". Heading on p. 320; the letter runs to p. 322. Note the edition gives "vendredi" for Letter 431, of the same date.)
-
-Confess without blushing, if you dare, that promising and keeping are not the same thing; you were to give me an exact and detailed account of a certain conversation as soon as you had had it; you had it and you wrote to me the next day; you contented yourself with telling me a word of it and putting off the rest till the next post; a fortnight has gone by without my hearing of you; yesterday I received a little note, but your horses were at your chaise, you were going to Lord Ossory's. The post before, Conty had received a letter from his brother, who told him that you were leaving the next day, the 22nd, for Bath; I did not doubt it in the least, and I learn the contrary today; which of the two is one to believe? You are a strange character; you will often be, between M. Francis, Madame de Roncherolles and me, the subject of our conversations. You have not, you say, received your porcelains; I sent at once to Madame Poirier; here is the answer she made me: I shall put off being paid until you have acknowledged receipt of her consignment.
-
-I await the tea with the greatest impatience; I am at my last hour, that is to say I have just begun my last pound; my tea has become famous; it is a sort of fashion, which makes for great consumption; here is a little paper of M. Saint-Paul's which is to serve you as instruction; it must be followed exactly; I have already had some from him by the route he indicates.
-
-Do you reckon on giving me no information about your health, or your father's, or your affairs, private as well as public? By public ones I mean what you will do in Parliament; will you speak there, have you not already spoken? M. Hubert claims you have begun to shine. Do not disdain my questions; I put them to very few people; they should prove to you a great deal of interest, and it is the greatest proof of my friendship.
-
-I am very anxious about M. Walpole's health, I shall take good care not to tell him so; I have had from him only a note he wrote me the day he arrived in London; it is only through you that I can have news of him, but you will not be able to give me any for a long time; M. Francis claims that you will not be in London before the 14th; do for me, my dear little Craufurt, all that you know I would do for you on a like occasion.....
-
-The news of the day is the return to court of the ducs d'Orléans and de Chartres; I send you the letter that put an end to their disgrace; when you have read it, send it to M. Walpole and tell me your opinion of it; mine is to approve it infinitely.
-
-*Notes, pp. 320-322 (editor).* None printed.
-
 ## Status
 
 Second pass: 23 Dec 2026, pages 297-320 compared with images (leaves 303-326), plus pp. 321-322 (leaves 327-328) to complete Letter 432, whose heading falls on p. 320 and which the first pass had left out.
