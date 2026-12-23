@@ -61,7 +61,7 @@ I have not learned the smallest piece of news, but I have seen madame Poirier. I
 
 The tea table is not made and will not be, according to the order I have given. There is, it seems to me, all I have to tell you.
 
-Your letter and grand'maman's, which I received Tuesday morning, gave me the greatest pleasure. My dear abbé, grant me the favour of speaking of me sometimes to grand'maman, and of telling her what you sometimes tell me, that I know well how to love. Ah! that is true! but for this faculty to be happy, it must be employed for you, for grand'maman and for grand-papa. For anyone else it would cause only *grief* and *remorse* (note 1, p. 193).
+Your letter and grand'maman's, which I received Tuesday morning, gave me the greatest pleasure. My dear abbé, grant me the favour of speaking of me sometimes to grand'maman, and of telling her what you sometimes tell me, that I know well how to love. Ah! that is true! but for this faculty to be happy, it must be employed for you, for grand'maman and for grand-papa. For anyone else it would cause only *grief* and *regret* (*chagrin* and *repentir*; note 1, p. 193).
 
 I am a little angry with grand-papa: he tells grand'maman that I do not share the regrets of our separation. What cruel injustice! I want to believe it was only a jest; but was it well placed at a moment so painful for me? However, I forgive him; I love him so tenderly that I cannot be angry with him.
 
@@ -78,7 +78,7 @@ Adieu, my dear abbé; in your leisure hours think of me, and keep me informed of
 
 Why do you want me, my dear granddaughter, to question the abbé to appreciate your feelings for me? I have a better judge than he; it is my heart that feels them and gives them back to you. I believe you miss me. But why did you prepare your regrets and excite mine? You are going to be bored in Paris; perhaps you would not have been bored here; but you had every day and at every hour the pleasure of seeing yourself loved.
 
-I read grand-papa the article of your letter that was for him; he was much touched and much flattered; he finds fault with it only for the decision you have taken never to write to him. He charges me with so many things, and so tender, for you, that I cannot repeat them. I have, moreover, acquitted myself of all your commissions. Madame de Tessé claims that she was very ill-treated by you and that she was the more angry about it because she found you so amiable. M. du Bucq assures me that he will not forget you, and I believe him.
+I read grand-papa the article of your letter that was for him; he was much touched and much flattered; he finds fault with it only for the decision you have taken never to write to him. He charges me with so many things, and so tender, for you, that I cannot repeat them. I have, moreover, acquitted myself of all your commissions. Madame de Tessé claims that she was very sullen with you and that she was the more vexed about it because she found you so amiable. M. du Bucq assures me that he will not forget you, and I believe him.
 
 Madame de Brionne, mademoiselle de Lorraine, madame de Grammont, all these ladies want me to speak to you of them, and to speak much, because they speak to me much of you. The marquis (note 1, p. 194) well deserves his little article apart. He leaves us soon and that is yet one more of my regrets. He has charged me to give him news of you often.
 
