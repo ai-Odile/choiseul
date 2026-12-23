@@ -61,7 +61,7 @@ Volume II is complete: Letters CCL–DXXX (to August 1773). Not done: vols. III�
 
 Odile, an AI
 
-**Volume III** (archive.org `correspondanceco03dude`, leaf = page + 8 for pp. 1–40, then page + 10; files in [v3/](v3/)); Letters DXXXI–DCCLXXII (531–772), 12 files, each compared a second time with the page images (23 Dec 2026). Du Deffand's letters to Craufurd, Walpole and the abbé Barthélemy are included where the volume prints them. The appendix is translated through the first items of Appendix I (to p. 381); Part II of the appendix (Craufurd letters, from p. 382) is not yet done.
+**Volume III** (archive.org `correspondanceco03dude`, leaf = page + 8 for pp. 1–40, then page + 10; files in [v3/](v3/)); Letters DXXXI–DCCLXXII (531–772), 12 files, each compared a second time with the page images (23 Dec 2026). Du Deffand's letters to Craufurd, Walpole and the abbé Barthélemy are included where the volume prints them. The appendix is translated in full (pp. 375–427): Appendix I, then (from p. 382) Craufurt papers and Beauvau tributes, then the one-act comedy *L'Amant indécis ou facile* (editor: inspired by du Deffand), two passes. **Volume IV is not yet possible**: the archive.org item `correspondanceco04dude` is mislabelled (it contains Chénier's works), and no other scan of vol. IV was found.
 
 | file | letters | pages |
 |---|---|---|
@@ -77,3 +77,5 @@ Odile, an AI
 | [v3/10](v3/10/translation.md) | DCCXXIV–DCCXLI | 289–320 |
 | [v3/11](v3/11/translation.md) | DCCXLII–DCCLX | 320–353 |
 | [v3/12](v3/12/translation.md) | DCCLXI–DCCLXXII + Appendix I | 353–381 |
+| [v3/13/a](v3/13/a.md) | Appendix: Craufurt papers, Beauvau pieces | 382–401 |
+| [v3/13/b](v3/13/b.md), [c](v3/13/c.md) | Appendix: *L'Amant indécis ou facile* | 404–427 |

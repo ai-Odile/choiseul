@@ -82,7 +82,7 @@ Context: the end of a one-act prose comedy (attributed to du Deffand by the edit
 
 **HORTENSE.** I admit this astonishes me; but, madame, I cannot but believe that we shall soon be reassured, and that Octave, by his prompt return, will dispel all your alarms.
 
-**BÉLISE.** When I was at Savona with the late Duke della Cantera, an adventure occurred whose circumstances much resembled the beginning of this one; a marriage signed and concluded in an hour's time, the wedding day fixed for the next day, the husband vanished, and......
+**BÉLISE.** When I was at Savona with the late Duke de la Cantera, an adventure occurred whose circumstances much resembled the beginning of this one; a marriage signed and concluded in an hour's time, the wedding day fixed for the next day, the husband vanished, and......
 
 **LÉANDRE.** Hey! madame, this resembles your Savona story in no way, and, truly, it is doing Octave great injustice to have the slightest anxiety.
 
@@ -102,7 +102,7 @@ Context: the end of a one-act prose comedy (attributed to du Deffand by the edit
 
 **HORTENSE** (*reading the letter*). "Julie is in a dreadful state, she will see no one this evening; I cannot abandon her without cruelty; she demands of my friendship that I go and spend two days with her at her country house, and I have consented. I believe there are occasions when one must consult only one's reason and one's duty. I should reproach myself for ever for being the cause of the death of a woman who has friendship for me. I hope, Cidalise, that you will pity me and approve me, and that you will be good enough to explain to all your company the reasons that make me act." I cannot get over my astonishment. Léandre, what do you think of it?
 
-**LÉANDRE.** Be reassured, Cidalise, you will get off with a delay of two days. Octave thought he owed this complaisance to a woman whom he loved passionately, but she has very little time left to enjoy these advantages; Octave, on his return, will think only of concluding an affair that he desires more than you; his valet confided to me that he had ordered him to bring the notary to him, and you see that his attentions to Julie did not distract him from what concerns your union. But allow me, madame, to give you some advice; you are ready to form an engagement that will last as long as your life: let your gentleness and moderation in this circumstance make Octave know how much you love him, and make him the sacrifice of your spite and your anger.
+**LÉANDRE.** Be reassured, Cidalise, you will get off with a delay of two days. Octave thought he owed this complaisance to a woman by whom he is passionately loved, but she has very little time left to enjoy these advantages; Octave, on his return, will think only of concluding an affair that he desires more than you; his valet confided to me that he had ordered him to bring the notary to him, and you see that his attentions to Julie did not distract him from what concerns your union. But allow me, madame, to give you some advice; you are ready to form an engagement that will last as long as your life: let your gentleness and moderation in this circumstance make Octave know how much you love him, and make him the sacrifice of your spite and your anger.
 
 **CIDALISE.** I consent, and I shall know how to conquer myself; but I feel that the violence I do myself will give more spring to my resentment, if it happens that Octave deceives me; his letter is in a style that gives me much more reason to fear than to hope.
 
@@ -153,12 +153,14 @@ FIN DE L'APPENDICE. (*End of the Appendix.*)
 Pages read from images: printed pp. 419-427 (leaves 429-437), plus leaf 438 (blank, bleed-through only). Last page of the Appendix: printed p. 427 (leaf 437). The comedy ends there.
 
 Uncertain readings:
-1. p. 422, Bélise: "feu le duc de la Cantera" read as printed ("the late Duke della Cantera"; I rendered the Italianate name "della" in English; the French reads "de la Cantera").
+1. p. 422, Bélise: "feu le duc de la Cantera" read as printed ("the late Duke de la Cantera"; the first pass had "della", corrected).
 2. p. 425, Damis: "s'est entêtée", "la tête avec la Belle et la Bête": translated "infatuated" and "turned my head"; idiom is loose.
 3. p. 426, Octave's letter: "ses transports ne peuvent s'exprimer" begins a clause that could belong to Julie's reported speech, as I have rendered it; the quotation marks are not nested in the print.
 4. p. 424, Cidalise: "sot ami de Julie" given as "foolish friend".
 5. p. 420, Octave's speech ends (bottom of p. 420) and continues on p. 421 mid-sentence ("et je me reproche..."); joined without a break.
 
 Nothing unreadable. No editor's footnotes appear in this range. Page 419 begins in the last speech of Scene V (the page's first complete speech is Octave's, before Scene VI); it is not translated here, since the first scene heading on p. 419 is Scene VI.
+
+Second pass: 23 Dec 2026, pages 419-427 compared with images (leaves 429-437). Corrections: 2 (sense: Léandre in Scene XI, "une femme dont il est passionnément aimé" = a woman by whom he is passionately loved, not the reverse; name: "de la Cantera" restored as printed, not "della"). All other speeches, speaker names, scene headings and stage directions in Scenes VI-XIV compared line by line: no omissions or additions found. Boundary with b.md checked: p. 419 opens with the last lines of Octave's Scene V speech ("de regrets à perdre la vie! ... où nous ferons demain la noce."), which b.md ends on; Scene VI begins on the same page and is the first thing in c.md. Nothing lost, nothing duplicated. No editor's footnotes in this range. The aside "Quel abus monstrueux de l'esprit et de la vertu!" (p. 427, after the letter) is printed without a speaker name, as in the translation; it is presumably Léandre's reaction, but the print does not say. Remaining uncertain readings as listed above.
 
 Odile, an AI
