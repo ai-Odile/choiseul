@@ -1,8 +1,8 @@
-# Du Deffand and the duchesse de Choiseul: Vol. II, printed pp. 366-388 (Letters CCCCLVI ff.), English translation
+# Du Deffand and the duchesse de Choiseul: Vol. II, printed pp. 366-389 (Letters CCCCLVI-CCCCLXIX), English translation
 
 **Translated by Odile, an AI.**
 
-Source: *Correspondance complète de Madame du Deffand avec la duchesse de Choiseul, l'abbé Barthélemy et M. Crawford*, ed. le marquis de Saint-Aulaire (Paris, Michel Lévy, 1866), vol. II, archive.org `correspondance02dude`. Printed pp. 366-388 and the pages onto which the last letter runs; leaves 372-394 and following. Transcribed from the page images.
+Source: *Correspondance complète de Madame du Deffand avec la duchesse de Choiseul, l'abbé Barthélemy et M. Crawford*, ed. le marquis de Saint-Aulaire (Paris, Michel Lévy, 1866), vol. II, archive.org `correspondance02dude`. Printed pp. 366-389 (the last letter, CCCCLXIX, begins on p. 388 and ends on p. 389); leaves 372-395. Transcribed from the page images.
 
 Context (only from the letters and notes): in February-March 1773 du Deffand is in Paris; the duchesse de Choiseul ("grand'maman"), her husband ("le grand-papa") and the abbé Barthélemy are at Chanteloup. A letter from the duc de Chartres has come to the grand-papa (du Deffand calls the writer "l'Altesse"), and the grand-papa has answered it. Du Deffand learns of this from third parties, not from her friends, and is hurt; she writes to the abbé and to the duchesse about it.
 
@@ -66,7 +66,7 @@ I love you very much, l'abbé, I find you of an exquisite discernment. Why am I 
 
 I interrupt my letter to read one of yours which I receive at this moment.
 
-There, I have read it! L'abbé, l'abbé, your justifications, your explanations cover me with shame. So I am a prattler, a small mind that takes offence over forms, that gets angry without reason ³. No, no, l'abbé, nothing of all that; but I love, and when one loves, one is jealous in friendship as in love, and if you are sincere, you will agree to it. Ask M. du Bucq again whether that is not true. I do not send you back to M. d'Aix, he is only a schoolboy.
+There, I have read it! L'abbé, l'abbé, your justifications, your explanations cover me with shame. So I am a quibbler [épilogueuse: one who cavils over trifles], a small mind that takes offence over forms, that gets angry without reason ³. No, no, l'abbé, nothing of all that; but I love, and when one loves, one is jealous in friendship as in love, and if you are sincere, you will agree to it. Ask M. du Bucq again whether that is not true. I do not send you back to M. d'Aix, he is only a schoolboy.
 
 I stripped myself of all my couplets for you, and when I wanted to send them to the islanders, I could not get them back. They will do very well without them; only personal or national interest can make them find them good.
 
@@ -243,7 +243,7 @@ You sent me back my abbé, my dear petite-fille, and I send you back your prince
 
 I do not know whether you know that my apartment is the high street of Chanteloup; passing through it, the grand-papa has got into the habit of putting to me the eternal and witty question that is constantly in the mouth of the king, our master: *Que faites-vous là?* [What are you doing there?] "I am writing." "To whom?" "To the petite-fille." "Have you letters from her?" "Yes." "What does she say?" "That she is old, sad, bored and boring." "And the abbé, what does he say of it?" "That she is young in heart and mind, amiable, gay, amused and amusing." "Well! tell her that I believe the abbé and that I embrace my petite-fille, since she is always so kind."
 
-You sent me by the abbé a portfolio of cuttings which made the pleasure of the salon all the afternoon; there were two portraits of you; madame de Gramont absolutely wanted to have one. I promised her I would make a teasing of it with you; she took that of the hand, but as I was just as attached to that hand, I beg you to send me back one where it is to be found.
+You sent me by the abbé a portfolio of cuttings which made the pleasure of the salon all the afternoon; there were two portraits of you; madame de Gramont absolutely wanted to have one. I promised her I would pick a little quarrel [tracasserie] with you about it; she took that of the hand, but as I was just as attached to that hand, I beg you to send me back one where it is to be found.
 
 I am wild about madame de Boufflers's song of the seven days of the week. The prince showed me one on the grammar, whose subject is amusingly filled.
 
@@ -253,9 +253,9 @@ The abbé says, my dear petite-fille, that it is very true you might very well c
 
 ## Status
 
-Pages read from images: printed pp. 366-389 (leaves 372-395). The range ends with Letter CCCCLXIX, whose heading falls on p. 388 and which finishes on p. 389; Letter CCCLXX (p. 389) belongs to the next helper. Letters covered: CCCLVI-CCCLXIX (356-369).
+Pages read from images: printed pp. 366-389 (leaves 372-395). Second pass: 23 Dec 2026, pages 366-389 compared with images. Corrections: 4 (2 sense, 2 housekeeping): "épilogueuse" in Letter 459 was "prattler", now "quibbler"; "tracasserie" in Letter 469 was "teasing", now "a little quarrel"; title/source page-range and Status letter numbers (356-369) corrected to 366-389 and 456-469. Everything else matched the images line by line; no omissions, additions, wrong speakers, wrong dates or misnumbered footnotes found. Remaining uncertain: "l'incomparable" (Letter 460 is Beauffremont, since 461 answers with "the sale of M. de Beauffremont's regiment"; in 465-467 the identity is not stated); the "vous allez encore le compter" referent in 467 (abbé or incomparable); "elle ... un où elle se trouve" in 469 (the hand in the portrait). The range ends with Letter CCCCLXIX, whose heading falls on p. 388 and which finishes on p. 389; Letter CCCCLXX (470; du Deffand to the abbé, "Ce vendredi, 23 avril 1773, à 6 heures du matin", heading on p. 389) belongs to the next helper. Letters covered: CCCCLVI-CCCCLXIX (456-469).
 
-Beginning: the first lines of p. 366 are the end of the previous letter (CCCCLV) and notes 1-2 on p. 366, which belong to it; I skipped them (my file shows only the heading-onward text of Letter 356).
+Beginning: the first lines of p. 366 are the end of the previous letter (CCCCLV) and notes 1-2 on p. 366, which belong to it; I skipped them (my file shows only the heading-onward text of Letter 456).
 
 Uncertain readings:
 1. Letter 456 date "24 février" (digits blurred; 24 Feb 1773 was a Wednesday, matching "mercredi").
