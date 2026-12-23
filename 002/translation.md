@@ -221,6 +221,19 @@ Uncertain readings and oddities (11):
 10. Letter XXXI: "madame la comtesse de Choiseul" (the end) is not identified by the editor.
 11. Letter XXXII is headed "A Chanteloup" in the edition though she writes of Versailles circles; left as printed. The two lines of verse in XXXII (Orestes/Agamemnon) are unattributed by the editor.
 
+Second pass: 23 Dec 2026, pages 23-46 compared with images (leaves 165-188). Letter XXXIII's heading (p. 46, "Ce mercredi, 25 juin 1766") confirmed as the boundary; the end of the previous letter on p. 23 is not in this file, as intended. No letter is missing or incomplete between XXIII and XXXII; all footnotes present and correctly numbered.
+
+Corrections made (8, all small):
+1. XXIII: "demi-quart d'heure" was "a quarter of an hour"; now "half a quarter of an hour".
+2. XXIV: "je ne prends point le change" was rendered literally; now "does not deceive me".
+3. XXVII: "je n'en ai eu que faire" was "had nothing to do with it"; now "had no use for it".
+4. XXVII: "ma versade" (the carriage overturning) was "my upset"; now "my overturn".
+5. XXIX: "l'étonnement fondé où vous êtes" lacked "your"; now "your well-founded astonishment".
+6. XXX: "Prenez votre parti sur lui" was "make up your mind about him"; now "resign yourself about him".
+7. XXXI: "n'est pas importune" was mistranslated "not important"; now "not importunate" (sense error; it changes her opening).
+8. XXXI: "après l'avoir bien ballotté" referred to "it"; the object is Walpole: "tossed him about".
+Remaining uncertain: the ones listed above (nos. 1-11); "à vue d'oiseau" (XXX) kept as "bird's-eye view"; "ballotté" and "versade" are my best readings.
+
 Nothing unreadable. The long note on p. 36 and the p. 32 note were fully legible. Footnote numbering follows the editor; the "[Editor's French rendering...]" bracket in Letter XXV is mine and the only addition besides [unidentified] marks.
 
 Odile, an AI
