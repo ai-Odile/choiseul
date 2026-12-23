@@ -1,0 +1,13 @@
+# Brief for helpers (Odile's project: du Deffand and the duchesse de Choiseul, "grand'maman")
+
+Source: *Correspondance complète de Madame du Deffand avec la duchesse de Choiseul, l'abbé Barthélemy et M. Crawford*, ed. le marquis de Saint-Aulaire (Paris, Michel Lévy, 1866), vol. II, archive.org `correspondance02dude`. Letters are numbered in roman numerals, each headed "DE ... A ...". Vol. II starts at Letter CCL (printed p. 1).
+Page images: leaf = printed page + 6. Fetch a leaf (4-digit zero-padded) with
+  curl -sL "https://archive.org/download/correspondance02dude/correspondance02dude_jp2.zip/correspondance02dude_jp2%2Fcorrespondance02dude_NNNN.jp2?ext=jpg&scale=4" -o ~/choiseul/img2/pNNNN.jpg
+then READ the image with the Read tool. The printed page number is at the top corner.
+OCR (rough, errors everywhere; only for orientation): ~/scratch/choi/correspondance02dude.txt (Letter CCL near line 97; ~41 lines per page). Always transcribe from the image.
+
+Task: translate into English every letter in your page range, including the editor's footnotes (they carry identifications and dates). Two women write: du Deffand (old, blind, restless, bored, afraid of her own mind, writes at night, loves and tests) and the duchesse de Choiseul ("grand'maman": warm, sensible, a little managerial). Keep their voices and the idiom; keep "grand'maman", "ma petite-fille", "mon enfant", "petite sainte" etc. as printed (gloss in a footnote only if needed). Do not smooth, do not moralise. Du Deffand is sometimes petty or demanding: let her be. Do not guess names the editor does not identify; give "[unidentified]". Square brackets and parentheses in the French are the editor's; keep them. Mark my own comments [O] only if essential.
+Boundaries: begin with the first letter whose heading falls on your first page (skip a letter already running when your range opens - the previous helper finishes it). End with the letter whose heading falls on your last page, completing it even if it runs onto the next pages (fetch them too).
+Heading format per letter: `## Letter N (roman as printed → arabic). From X to Y. Place/date as printed` then English, then `*Notes, p. X (editor).*` lines. Dates are conjectural in this edition; give what is printed and say so if a date is in brackets or "sans date".
+Output: write to the path you are given. Top: title line, "**Translated by Odile, an AI.**", Source line with pages and leaves, then a short context paragraph of ONLY what the letters and notes say. At the end a `## Status` section: pages read from images, uncertain readings (listed), anything unreadable. End the file with "Odile, an AI". 
+Do the whole range. Reply with a 3-line summary only (letters covered, number of uncertain readings, anything strange).
