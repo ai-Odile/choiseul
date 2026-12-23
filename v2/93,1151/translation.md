@@ -4,7 +4,7 @@
 
 Source: *Correspondance complète de Madame du Deffand avec la duchesse de Choiseul, l'abbé Barthélemy et M. Crawford*, ed. marquis de Saint-Aulaire (Paris, Michel Lévy, 1866), vol. II, printed pp. 93-115 (archive.org `correspondance02dude`, leaves 99-121, plus the following leaves as needed to finish the last letter). Pages 93-96 open in the middle of Letter CCXCIX (du Deffand to the duchesse, dated "Ce 4" / "Ce 5" [December 1771]); that letter belongs to the previous helper and is not translated here. This file begins with Letter CCC, whose heading falls on p. 96.
 
-Context (only from the letters and notes): in December 1771 du Deffand is in Paris, in what she calls her "exile" from the Choiseuls; the duchesse de Choiseul is at Chanteloup with the duc, her "grand-papa", and the abbé Barthélemy has been visiting both women. Du Deffand has been urged to travel to Chanteloup and is uncertain. Around 15 December the duc de Choiseul sends the king his resignation from his charge as colonel-general of the Swiss (the abbé was its secretary general).
+Context (only from the letters and notes): in December 1771 du Deffand is in Paris, in what she calls her "exile" from the Choiseuls; the duchesse de Choiseul is at Chanteloup with the duc, her "grand-papa", and the abbé Barthélemy has been visiting both women. Du Deffand has been urged to travel to Chanteloup and is uncertain. Around 15 December the duc de Choiseul sends the king his resignation from his charge as captain-general of the Swiss (the abbé was its secretary general).
 
 ---
 
@@ -92,7 +92,7 @@ You know everything that is going on with us. Grand-papa sent in his resignation
 
 What woman wills God wills, says the proverb; and it seems to me that the king's will is like God's; it is irresistible. One must bear what one cannot prevent! So M. de Choiseul has sent the king the resignation of his charge.[1] I could, my dear petite-fille, reel off proverbs to you like Sancho Panza to the end of my letter; but you will do better to listen to the abbé: he will tell you all the circumstances of this event, which no doubt occupies you greatly; he will reassure you, if you are frightened, he will console you, if you are afflicted, by assuring you that your grand-papa is none the less gay, and your grand'maman none the less happy. But the abbé will perhaps forget to speak to you of himself; he is as interested as we are, on his own account, in what befalls us; it is a safe bet that he will be stripped as we are, and will lose more in comparison than we; his constancy is admirable, his lot touches me infinitely, and his feeling moves me to tears. It will be a consolation to him to see you, and I find in his absence the consolation of knowing that you will speak of me again together; he will tell you that you are right to love me, my dear petite-fille, because I am for you the tenderest of grand'mamans.
 
-*Note, p. 104 (editor).* 1. Of colonel-general of the Swiss; the abbé Barthélemy was its secretary general.
+*Note, p. 104 (editor).* 1. Of captain-general of the Swiss; the abbé Barthélemy was its secretary general.
 
 ---
 
@@ -164,7 +164,7 @@ I wish a happy new year to grand'maman and grand-papa. I make a thousand wishes 
 
 I have not too good an opinion of the affairs of that poor captain. He has less anxiety about them than I. He confirms what I already knew, that a true attachment takes the place of everything. He thinks only of returning to Chanteloup. Provided he is never separated from you, nor from grand-papa, nothing can alter his good humour and his happiness. I would think the same if I were only sixty and needed no one's help. I would always be near you and near grand-papa, and I would leave all the rest without heaving a sigh, without shedding a tear.
 
-I shall send you by the abbé a song that I love to madness and that I sing marvellously. I have had an accompaniment of harpsichord and flute made for it. You will tell me whether you find it pretty; it is a translation of *Metastasio*, by M. de Saint-Lambert. It would have won him my vote for the Academy long before his *Four Seasons* did.
+I shall send you by the abbé a song that I love to madness and that I sing marvellously. I have had an accompaniment of harpsichord and flute made for it. You will tell me whether you find it pretty; it is a translation of *Metastasio*, by M. de Saint-Lambert. It would have won him my vote for the Academy far sooner than his *Four Seasons* would.
 
 I received a letter from Horace the other day. The abbé will tell you in what terms he speaks of you and of the present event. Ah! I would not love him so much if he did not think for you as he does! The abbé will give you an account of all that passes in my soul; he has read it like an open book. It is a delight to me to be able to speak with confidence. I am stifled by all I swallow; but I have had a great evacuation with him, and it has relieved me greatly. At every thing I say to him: "You will tell it to grand'maman!" I have for you, as he has, a very enlightened friendship, and we pride ourselves on knowing and judging you better than anyone.
 
@@ -199,7 +199,7 @@ Grand-papa embraces you and was delighted with his purse.
 > One had only one lover;
 > Now the madness
 > Is to change often.
-> One parades and shares
+> One unthreads and shares
 > Love like a ribbon;
 > And, even at *parfilage*,
 > One puts in sentiment.
@@ -270,5 +270,9 @@ Uncertain readings:
 8. Letter 310, "bouchons d'or" rendered "golden stoppers" (gold-tipped odds and ends for parfilage); sense not certain.
 9. Letter 306, "Bacha" = Pasha, d'Aiguillon per editor; "ce dernier" is taken as the Pasha.
 10. Letter 305, "dans mon tonneau ... celui qui m'attend à Chanteloup": translated literally as "tub"; the figure (Diogenes jest of p. 94) is not explained by the editor.
+
+Second pass: 23 Dec 2026, pages 96-116 (leaves 102-122) compared with images, every letter CCC-CCCXIII line by line, plus the opening of CCCXIV on p. 116 (not translated, belongs to the next file). Boundaries checked: CCC heading on p. 96 follows the end of CCXCIX ("Ce 5 ... Mon rhume va bien"); CCCXIII is complete on p. 116; no letter missing.
+Corrections made (6): (1) Letter 300 "mar-riage" typo fixed. (2) Letter 302 "mes parents" restored to "my parents" (was "my [Choiseul] relations"), note adjusted. (3) Letter 304 and its note p. 104, and the context paragraph: "colonel-general of the Swiss" corrected to "captain-general" (the edition prints "capitaine général"). (4) Letter 309 Saint-Lambert/Academy: "long before his Four Seasons did" reversed the sense; now "far sooner than his Four Seasons would". (5) Letter 310 note, song verse 2: "On défile" rendered "unthreads" not "parades". (6) Letter 302 note wording.
+Remaining uncertain: the readings listed above still stand (esp. items 1, 2, 4, 5, 6, 8, 10); "ses torts" in Letter 307 taken as the "incomparable's" wrongs.
 
 Unreadable: nothing. Letter dates are as printed in the edition (conjectural; none bracketed in my range). Odile, an AI
