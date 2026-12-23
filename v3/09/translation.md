@@ -114,7 +114,7 @@ I am going to close this letter to send it to Madame de Grammont. I beg you to k
 
 ## Letter DCCIX (709). From Madame du Deffand to the duchesse de Choiseul. "Ce jeudi, 5 juin 1777."
 
-I did not hope for your news, dear grand'maman, until after you had been rid of the illustrious mob, but your kindnesses always exceed my expectation. Yesterday I received a letter from the comte de Broglie; he had already had M. le comte d'Artois to dinner, he was expecting him yesterday to sup and sleep. I judge that today he will be at Ormes, that he will stay there tomorrow and that you will have him early on Saturday. Perhaps you will receive this letter by M. d'Arras; I am going to make it short so that he is not found gone; if he has gone, it will leave by the post and you will not receive it until tomorrow evening.
+I did not hope for your news, dear grand'maman, until after you had been rid of the illustrious mob, but your kindnesses always exceed my expectation. Yesterday I received a letter from the comte de Broglie; he had already had M. le comte d'Artois to dinner, he was expecting him yesterday to sup and sleep. I judge that today he will be at Les Ormes, that he will stay there tomorrow and that you will have him early on Saturday. Perhaps you will receive this letter by M. d'Arras; I am going to make it short so that he is not found gone; if he has gone, it will leave by the post and you will not receive it until tomorrow evening.
 
 I am impatient for you to have seen the Emperor; I believe you will have a very good opinion of him; you will find him a reasonable man, of decided character, and in whom the title of emperor effaces or weakens neither the qualities nor the virtues of a perfectly honest and sociable man. His dignity is, so to speak, the very distinct garment of his person. In short, he has been six weeks here, going everywhere, observing everything, talking much, without giving hold to the slightest criticism.
 
@@ -128,7 +128,7 @@ I shall not let the grand abbé leave, dear grand'maman, without giving him a li
 
 A little accident happened to the king yesterday: being out hunting, he wanted to cut a branch from a tree; I am going to copy to you what M. de Beauvau wrote me.
 
-"The king wanted to cut a branch: it offered less resistance than the blow had force, and the point of the knife entered, as it fell, into the flesh of the thigh near the knee, and penetrated to the depth of a line. The wound bled a great deal. M. de Poix dressed it first and bandaged it with his handkerchief. The local surgeon came at once, who did nothing more, and the king came back here saying he felt no pain and that there was no reason to send for the first surgeon. However it is judged that he will be five or six days without going out."
+"The king wanted to cut a branch: it offered less resistance than the blow had force, and the point of the knife entered, as it fell, into the flesh of the thigh near the knee, and penetrated to the depth of a line. The wound bled a great deal. M. de Poix dressed it first and bandaged it with his handkerchief. The surgeon of the quarter [chirurgien de quartier, on rota duty] came at once, who did nothing more, and the king came back here saying he felt no pain and that there was no reason to send for the first surgeon. However it is judged that he will be five or six days without going out."
 
 Happily this accident is nothing, but it might have been very considerable if the vena cava had been pierced.
 
@@ -156,7 +156,7 @@ Madame de Beauvau sends you a thousand thanks for the attentions you showed M. a
 
 ## Letter DCCXII (712). From the abbé Barthélemy to Madame du Deffand. "18 juin 1777."
 
-Madame la maréchale will doubtless have told you that M. le comte de Falkenstein ² was to arrive here. You expect details. I shall neglect none of them; but you must be grateful to me for the sacrifice. My head is pulled at from every side, each word costs me an effort. Imagine Bajazet writing to the princess with a running noose about his neck, which two mutes tighten with all their strength at every word he writes. There is my position. It has not been so sad since I compared myself to Bajazet.
+Madame la maréchale will doubtless have told you that M. le comte de Falkenstein ² was to arrive here. You expect details. I shall neglect none of them; but you must be grateful to me for the sacrifice. My head is pulled at from every side, each word costs me an effort. Imagine Bajazet writing to the princess with a running noose about his neck, which two mutes tighten with all their strength at every word he writes. There is my position. It is no longer so sad since I compared myself to Bajazet.
 
 One must take things from higher up. M. le comte de Falkenstein arrived the day before yesterday at Saumur, worn out by the crowds he had found on the road, whether in Normandy or in Brittany. An incredible throng was gathered at every post. To avoid this importunity he had often taken cross-country roads; but from Nantes to Saumur the crowd had grown so much that it was no longer possible for him to keep his incognito. So he arrived at Saumur, saw the carabiniers there, had them manoeuvre and appeared very pleased. I spare you the account of all the evolutions he witnessed. To come to what interests you most, in the evening he went to sleep at Tours, in an inn in the faubourg where only carters lodge. He arrived at ten o'clock; yesterday morning, at five o'clock, he was on the bridge that has just been built and is not yet finished; but it will be soon, and if it were not, that would make no difference to you, nor to me either.
 
@@ -306,7 +306,7 @@ Why do you not follow grand-papa? I could not blame you for preferring Chantelou
 
 I am very glad you are content with M. Necker, I can answer for all his feelings for you and for grand-papa. In truth, I believe him a perfectly honest man. I am not a judge of his talents nor perhaps of his wit, of which I nevertheless believe he has a great deal; but as for his intentions, I am sure they are very good, and I take good care not to believe all the foolishness that is retailed; new reforms are going to appear without delay, they will be approved by the public, but very vexing for those they concern: it is a question of the administrators of the posts.
 
-I am making plans for this winter, little committees at my house, where we shall be only five or six: the président, Necker, M. de Castellane and the grand abbé, to whom I shall write ceaselessly; but this is the third letter I have written today, and that is enough for my strength.
+I am making plans for this winter, little committees at my house, where we shall be only five or six: the président, Necker, M. de Castellane and the grand abbé, to whom I shall write very soon; but this is the third letter I have written today, and that is enough for my strength.
 
 Allow me, dear grand'maman, to embrace you with all my heart. [This last sentence is the first line of p. 289.]
 
@@ -330,5 +330,14 @@ Uncertain readings or renderings:
 11. DCCXI: "la Caroline" translated "the Carolina".
 
 Unreadable: nothing. The page images were clean.
+
+Second pass: 23 Dec 2026, pages 257-289 compared with images (leaves 267-299; also read 266 for the tail of DCC). Letters DCCI-DCCXXIII all present and complete; no letter lost or misnumbered at either boundary (DCCXXIII ends on the first line of p. 289, DCCXXIV heading follows). Headings, dates, addressees, speakers and footnote marks all match the print.
+Corrections made: 4.
+1. DCCXII (sense error): "It has not been so sad since I compared myself to Bajazet" corrected to "It is no longer so sad since..." (the French is "Elle n'est plus si triste").
+2. DCCXXIII: "incessamment" (to whom I shall write) rendered "very soon", not "ceaselessly".
+3. DCCIX: "aux Ormes" given as "Les Ormes" (as in DCCXVIII, DCCXXI).
+4. DCCX: "chirurgien de quartier" rendered "the surgeon of the quarter [on rota duty]" instead of "local surgeon".
+Remaining uncertain readings: items 4, 5, 7 above (tire-laisses; the "Celui par qui..." sentence; DCCXXIII "faire marcher à la décrépitude") and "chirurgien de quartier" sense. The printed text of DCCXXIII has "le Necker" (no M.) in the committee list; rendered "Necker".
+
 
 Odile, an AI
