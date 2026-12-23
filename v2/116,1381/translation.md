@@ -107,7 +107,7 @@ I do not know when or by whom this letter will go; I write always while waiting,
 
 *This Monday, 3 February.*
 
-What could I add? News that the Beauvaus will know better than I, and which perhaps will change between now and tomorrow. There was no nomination, owing (they say) to the opposition of the Breton tyrant; he wanted neither the Monteynard nor the marquis de Chauvelin; the King wanted both; they claim the lady was very surprised yesterday morning on learning there would be no nomination. I hope you will learn on Wednesday evening that there is no more La Vauguyon. I give him the place of quartermaster in the other world.
+What could I add? News that the Beauvaus will know better than I, and which perhaps will change between now and tomorrow. There was no nomination, owing (they say) to the opposition of the Breton tyrant; he wanted neither the Monteinard (as printed) nor the marquis de Chauvelin; the King wanted both; they claim the lady was very surprised yesterday morning on learning there would be no nomination. I hope you will learn on Wednesday evening that there is no more La Vauguyon. I give him the place of quartermaster in the other world.
 
 ## Letter 317 (CCCXVII → 317). From the duchesse de Choiseul to du Deffand. At Chanteloup, 4 February 1772 (as printed)
 
@@ -119,7 +119,7 @@ At last the incomparable prince has received my letter, I have his answer; he wi
 
 I am charmed by your new love affair with M. de Gontaut; I am obliged to you both; it seems to me that you love yourselves in me; he had already boasted here of the supper you are to give him.
 
-You ask if I read. Hardly, because I have not the time; I am now at Le Vassor, he amuses me sometimes by his humour; you like prejudice and I like humour, provided I do not suffer from it; he interests me from time to time, but most often he bores me, and when he bores me it is to death.
+You ask if I read. Hardly, because I have not the time; I am now at Le Vassor, he amuses me sometimes by his temper [humeur]; you like prejudice and I like temper, provided I do not suffer from it; he interests me from time to time, but most often he bores me, and when he bores me it is to death.
 
 I shall not read the letters of Bussy; I no longer like kings, and I never liked courtiers.
 
@@ -142,7 +142,7 @@ You are charming, dear grand'maman, and I see with infinite pleasure that you ar
 
 While you amuse yourselves so well, we weep here for the loss (one must believe it irreparable) of the great duc de La Vauguyon;
 
-one must never lose one's burial ticket, so that no one can be ignorant in future that there existed so powerful a lord, who, disdaining, as was reasonable, the title of Most High, had enough modesty not to take that of more than Most High. I see a certain gormandising abbé bursting with laughter, who says: "There is the second volume of Robert Walpole's testament; she was astonished that he had not said the age at which he died, and she thinks this one has made out his burial ticket." Yes, monsieur l'abbé, they say he has done so, and it pleases me to believe it.
+one must never lose one's burial ticket, so that no one can be ignorant in future that there existed so powerful a lord, who, disdaining, as was reasonable, the title of Most High, had enough modesty not to take that of more than Most High. I see a certain mocking abbé bursting with laughter, who says: "There is the second volume of Robert Walpole's testament; she was astonished that he had not said the age at which he died, and she thinks this one has made out his burial ticket." Yes, monsieur l'abbé, they say he has done so, and it pleases me to believe it.
 
 Pont-de-Veyle is much better; he has no more fever, he goes out, he comes to my house every day; he is penetrated with gratitude for what I told him on your behalf.
 
@@ -234,7 +234,7 @@ The attack, the victory, all was in your name; it is you who made this new liais
 
 [1] De Mirepoix. (Editor's note, p. 137.)
 
-The other maréchale triumphs, and above all over her correspondence with grand-papa; she read me yesterday the verses he must have received. The last are rather pretty; the *Three Temples* are well found. You will see how charmed she was with the couplets of M. de l'Isle. The world is very comic, dear grand'maman; the best role is to be a spectator.
+The other maréchale triumphs, and above all in her correspondence with grand-papa; she read me yesterday the verses he must have received. The last are rather pretty; the *Three Temples* are well found. You will see how charmed she was with the couplets of M. de l'Isle. The world is very comic, dear grand'maman; the best role is to be a spectator.
 
 I supped yesterday at madame de La Vallière's; there was a man who told us that milord Sandwich, supping with a comedian named Foote, looked at him very fixedly. Foote said to him: Why do you stare at me so? "Because I am trying to see what your end will be: whether you will die of the... or whether you will be hanged." "That depends, milord, on whether I embrace your mistress or your principles."
 
@@ -256,7 +256,7 @@ Pages read from images: printed pp. 116-139 (leaves 0122-0145), all read directl
 
 Uncertain readings and choices:
 1. Letters 314, 315, 316, 324: "bureau" rendered "writing-desk" (a piece of furniture with bronzes and marquetry, "la cage" in 313); possibly a bureau-cabinet. Not certain.
-2. Letter 314: "ma petite-fille"/"le prince ... l'incomparable": the editor does not identify them; left as printed ("the incomparable one").
+2. Letter 314: "le prince ... l'incomparable": the editor does not identify them; left as printed ("the incomparable one").
 3. Letter 314: "Candlemas" for "la Chandeleur" (2 February).
 4. Letter 315: "dans mon tonneau" rendered "in my tub" (as in the previous range).
 5. Letter 316: "tatillonne" rendered "fussy woman"; "ils ne jettent pas les gigots par la fenêtre" literal ("legs of mutton"), idiom for not wasting money; madame d'Amblimont's mother-in-law unannotated.
@@ -270,6 +270,8 @@ Uncertain readings and choices:
 13. Letter 325: the Sandwich/Foote anecdote: the French has "si tu mourras de la... ou si tu seras pendu", with the ellipsis as printed; "principes" translated "principles".
 14. Letter 325 footnote 2: translated from the editor's quotation of "L'Espion anglais"; "il parut dire son Nunc dimittis" kept.
 15. Letter 322: "n'ayant pas encore l'appétit ouvert à midi" rendered literally.
+
+**Second pass: 23 Dec 2026, pages 116-139 compared with images (leaves 0122-0145).** 4 corrections: (a) Letter 317, Le Vassor: "humeur" is temper/ill humour, not "humour" (sense error); (b) Letter 319, "goguenard d'abbé" is mocking/jeering, not "gormandising"; (c) Letter 316, "Monteinard" spelled as printed (was Monteynard); (d) Letter 325, "triomphe de sa correspondance" now "in" not "over"; also removed a stray phrase from uncertain-reading item 2. Letter 314 opening, 325 end and the boundary with 313 and 326 checked: complete, nothing missing. Remaining uncertain: items 1-15 above.
 
 Unreadable: nothing. The couplets promised in Letter 321 are not printed.
 
