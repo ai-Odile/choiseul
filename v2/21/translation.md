@@ -42,11 +42,11 @@ M. and madame de Chauvelin are expected tomorrow; I cannot believe they will not
 
 It is always the same thing, my dear little girl: I have no more wit than the other day; I have no more to say, but I always have as much feeling for you, I always have an equal need to tell you so, and I want the prince to be my ambassador, my witness, my interpreter with you; I want, moreover, him to take charge of the negotiation of making you come here in October; the princess will be charged with it also; I cannot have too many nor too good negotiators for a thing so much desired.
 
-The grand-papa is better of his cold, his hand is well; he still has a few little splinters, but the large ones were taken out on Sunday; these last will be on Sunday next; he no longer has his arm in a scarf, he has a glove, he is already playing the pretty heart, on Sunday he will be quite a big boy; he embraces his little girl as tenderly as if she were already here, and I love her with all my heart, this little girl.
+The grand-papa is better of his cold, his hand is well; he still has a few little splinters, but the large ones were taken out on Sunday; these last will be on Sunday next; he no longer has his arm in a scarf, he has a glove, he is already playing the gallant [*il fait déjà le joli cœur*], on Sunday he will be quite a big boy; he embraces his little girl as tenderly as if she were already here, and I love her with all my heart, this little girl.
 
 ## Letter DXVIII (518). From Madame du Deffand to the duchesse de Choiseul. Paris, "this Tuesday 3 August 1773"
 
-You have not, dear grand'maman, misinterpreted as badly as you pretend the reproaches I made to the prince and to the abbé, and you are far from thinking that any correspondence could be more agreeable to me than yours. If you are not convinced of all my feelings, you must doubt everything. I sacrificed the pleasure of receiving your letters to the fear of adding to your fatigues; those are over now, I shall not be so considerate in future, and I dare to ask you not to send me any more through the abbé to give me news of you.
+You have not, dear grand'maman, misinterpreted as badly as you pretend the reproaches I made to the prince and to the abbé, and you are far from thinking that any correspondence could be more agreeable to me than yours. If you are not convinced of all my feelings, you must doubt everything. I sacrificed the pleasure of receiving your letters to the fear of adding to your fatigues; those are over now, I shall not be so considerate in future, and I dare to ask you no longer to rely on the abbé to give me news of you.
 
 I have seen M. and madame de Chauvelin; you can judge how many questions I put to them; they satisfied me perfectly, they were very pleased with your talents; no one ever made quicker progress: from schoolgirl you have all at once become mistress. The grand-papa was charmed by it. They told me the repertoire for next year. I take no pleasure in such plans; I would like to be able to make other ones, or at least that the scene should change its place. I am often seized with despair at being separated from you, and time, which brings everything, takes from me all hope. Think, dear grand'maman, that a week, that a month, are not for me what they are for you: all my steps are giant's steps, I have little left to take to reach the goal. These ideas are sad, and the more so as they are very true: they cast one into dejection without producing insensibility.
 
@@ -79,7 +79,7 @@ I do not even write to the abbé today, it would be too much, two of my letters 
 > They made my heart the tenderest,
 > They made it the happiest.
 
-Madame d'Houdetot had striking and unexpected ways of expressing herself: "At eighteen, when I had a husband, she would say, I counted on his taking me into society, to balls, to shows; that I should have new finery every day; it came to nothing. It was to procure all that for myself that I had married. I was out of pocket for it."
+Madame d'Houdetot had piquant and unexpected ways of expressing herself: "At eighteen, when I had a husband, she would say, I counted on his taking me into society, to balls, to shows; that I should have new finery every day; it came to nothing. It was to procure all that for myself that I had married. I was out of pocket for it."
 
 ## Letter DXIX (519). From Madame du Deffand to the duchesse de Choiseul. "This 6 August 1773"
 
@@ -101,7 +101,7 @@ A thousand loves to the grand-papa; I shall write tomorrow to the great abbé.
 
 ## Letter DXX (520). From Madame du Deffand to the abbé Barthélemy. "This 7 August 1773"
 
-I greatly fear, my dear abbé, that I displease grand'maman terribly by the letter I wrote her yesterday, but I was so alarmed about her state that I could not refuse myself the representations I have made her. I put this letter under your cover; do not hand it over if you think it useless or that it offends her, but truly I am very anxious. I do not trust what you tell me, you want to spare me, and then grand'maman forbids you to speak to me of her health. Do not doubt the desire I have to be near her. But, abbé, I am very old. It is not, however, the fatigue of the journey I fear, I am not afraid of shortening my days, I would sacrifice them all to her gladly; but who will answer to me that my head will not weaken? If I am to become like the président, I do not want to make anyone a witness of it. Those are the considerations that occupy me. You know me too well to doubt that I should be charmed to be near that grand'maman, near the grand-papa, with you, my abbé; far from fearing madame de Grammont, since I can flatter myself that I do not displease her, she pleases me infinitely.
+I greatly fear, my dear abbé, that I displease grand'maman terribly by the letter I wrote her yesterday, but I have been so alarmed (by others) about her state that I could not refuse myself the representations I have made her. I put this letter under your cover; do not hand it over if you think it useless or that it offends her, but truly I am very anxious. I do not trust what you tell me, you want to spare me, and then grand'maman forbids you to speak to me of her health. Do not doubt the desire I have to be near her. But, abbé, I am very old. It is not, however, the fatigue of the journey I fear, I am not afraid of shortening my days, I would sacrifice them all to her gladly; but who will answer to me that my head will not weaken? If I am to become like the président, I do not want to make anyone a witness of it. Those are the considerations that occupy me. You know me too well to doubt that I should be charmed to be near that grand'maman, near the grand-papa, with you, my abbé; far from fearing madame de Grammont, since I can flatter myself that I do not displease her, she pleases me infinitely.
 
 There is the faithful exposition of all that I think. I was delighted to see the prince, I like him very much, and you know I am right. I spent yesterday a very sweet evening with him, madame d'Enville, Pont-de-Veyle and the Caraccioli. One can find the latter quite amiable, but in the Italian way, in the *faridondaine* [trifling, flighty] manner, etc.
 
@@ -214,7 +214,7 @@ I have received a letter from our baron, he was about to leave Spa to go he know
 > *To the tune of the Tremblers.*
 > Are you a sexagenarian,
 > Give up the plan of pleasing,
-> Fear the contrary effect
+> For fear of the contrary effect
 > And of feeling disgusts.
 > To avoid sadness,
 > Companion of old age,
@@ -261,7 +261,9 @@ In the château, M. de N... arrived yesterday, M. de Bezenval is to arrive today
 
 ## Status
 
-Pages read from images: printed pp. 458-481 (leaves 464-487), all read directly from the page images, none from OCR. Editor's footnotes on pp. 466-467, 471, 472, 474, 475-476 and 479 are translated. Letter numbering: roman numerals as printed (DXIV-DXXV); the arabic equivalents (514-525) are mine.
+Second pass: 23 Dec 2026, pages 460-481 compared with images (leaves 466-487). Corrections: 5. (1) DXVIII: "ne plus vous en rapporter à l'abbé" is "no longer rely on the abbé", not "send me no more through the abbé" (sense error). (2) DXVII: "faire le joli cœur" rendered "playing the gallant" with French in brackets. (3) DXXIV: song line 3-4 "Crainte de l'effet contraire" is "for fear of", not an imperative. (4) DXX: "on m'a tellement alarmée" ("others have alarmed me"). (5) DXIX/p.467 note: "piquantes" = "piquant". Letter boundaries checked: DXIV begins on p.460 after the end of the Barthélemy journal-letter; DXXV complete to p.481; no letter missing (DXIV-DXXV consecutive). Footnote numbering and dates match the images, DXIV heading year is plainly printed 1774 (confirmed). Remaining uncertain readings are those listed below.
+
+First pass: Pages read from images: printed pp. 458-481 (leaves 464-487), all read directly from the page images, none from OCR. Editor's footnotes on pp. 466-467, 471, 472, 474, 475-476 and 479 are translated. Letter numbering: roman numerals as printed (DXIV-DXXV); the arabic equivalents (514-525) are mine.
 
 Not translated: the end of the previous letter on pp. 458-460 (a journal-letter of the abbé Barthélemy, starting before my range).
 
