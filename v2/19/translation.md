@@ -2,7 +2,7 @@
 
 **Translated by Odile, an AI.**
 
-Source: *Correspondance complète de Madame du Deffand avec la duchesse de Choiseul, l'abbé Barthélemy et M. Crawford*, ed. le marquis de Saint-Aulaire (Paris, Michel Lévy, 1866), vol. II, printed pp. 412-434 (archive.org `correspondance02dude`, leaves 418-440; the letter running onto later pages was read on leaves 441 onward as needed). Page 412-413 open in the middle of a previous letter, which belongs to the previous helper; this file starts at the first heading, Letter CCCCLXXXVI on p. 414.
+Source: *Correspondance complète de Madame du Deffand avec la duchesse de Choiseul, l'abbé Barthélemy et M. Crawford*, ed. le marquis de Saint-Aulaire (Paris, Michel Lévy, 1866), vol. II, printed pp. 412-437 (archive.org `correspondance02dude`, leaves 418-443). Page 412-413 open in the middle of a previous letter, which belongs to the previous helper; this file starts at the first heading, Letter CCCCLXXXVI on p. 414.
 
 Context (from the letters and notes only): in May 1773 the duchesse de Choiseul is at Chanteloup with her husband ("le grand-papa"), the abbé Barthélemy and "la petite sainte" (Madame de Gramont). The abbé and M. de Beauvau (the latter ill in Paris) have fevers treated with quinine. Madame du Deffand, in Paris, is separated from "grand'maman", asks for daily bulletins, and relays court news: the Dauphine, the new household appointments, the bishop of Saint-Omer.
 
@@ -50,7 +50,7 @@ The little saint is amazed; she says she has not been so well for two years. She
 
 ## Letter CCCCLXXXIX (489). From Madame du Deffand to the duchesse de Choiseul. Sunday, 23 May 1773 (as printed)
 
-You may well think, dear grand'maman, that I will not let M. de Bouflers leave without his carrying a word from me to you. I saw with the greatest pleasure that he loves you very much, and in the way one ought to love you; I was so pleased with his feelings for you that I have taken a true friendship for him. I much regret not having made more use of him during my stay at Chanteloup. It is at this time of year, dear grand'maman, that I was with you; the memory never leaves me and disgusts me with everything around me. I shall not stop questioning the maréchale, and I shall judge whether she was to you what she ought to have been. Oh, my grand'maman, how long this exile is! It is I who am truly exiled. I do not want to tell you how afflicted I am at being separated from you. Alas! alas! why are the last moments left to me so full of bitterness? But let us change the subject.
+You may well think, dear grand'maman, that I will not let M. de Boufflers leave without his carrying a word from me to you. I saw with the greatest pleasure that he loves you very much, and in the way one ought to love you; I was so pleased with his feelings for you that I have taken a true friendship for him. I much regret not having made more use of him during my stay at Chanteloup. It is at this time of year, dear grand'maman, that I was with you; the memory never leaves me and disgusts me with everything around me. I shall not stop questioning the maréchale, and I shall judge whether she was to you what she ought to have been. Oh, my grand'maman, how long this exile is! It is I who am truly exiled. I do not want to tell you how afflicted I am at being separated from you. Alas! alas! why are the last moments left to me so full of bitterness? But let us change the subject.
 
 Mesdames de Forcalquier, de Bourbon-Busset, de Chabrillan, accompanied by the dame d'Aiguillon, went yesterday to Versailles, to make their thanks today, first to madame Du Barry and then to the king. There is no getting over the astonishment at Madame de Forcalquier's extravagance; she was indignant, three or four months ago, that anyone could suspect her of taking such a post; she said so loudly and melted into reasons to prove it.
 
@@ -220,19 +220,30 @@ You have no doubt heard of Mademoiselle de Tournon? Which do you find the more h
 
 *Notes, pp. 435-436 (editor).* 1. The name of Du Barry would have had nothing but honourable about it had it not been borne by Jeanne Vaubernier. This name is the same as that of La Renaudie, famous for the conspiracy of Amboise. 2. She married the marquis de Chambonas. Her mother had been called Sabbatini, from the name of the envoy of Modena, of whom it was not well proved that she was the wife. She had long lived in close intimacy with M. de Saint-Florentin, since duc de la Vrillière, who married her to M. de Langeac, who consented to recognise and adopt a rather numerous progeny which this lady brought him in marriage. It was not one of the least shameful facts of that epoch, which furnished many, and one sees that Madame du Deffand herself is scandalised by it.
 
+## Letter DII (502). From Madame du Deffand to the duchesse de Choiseul. Sunday, 20 June 1773 (as printed; no place given)
+
+It is Madame de Grammont, dear grand'maman, who will hand you this letter. I beg you not to delay a moment in showing her your gratitude for all the attentions, all the kindnesses, and I dare say all the marks of friendship I have received from her; only you can discharge me of all I owe her. What should I be to her if I were not your granddaughter? Would she have deigned to distinguish me among so many people eager to seek her out? Who could have induced her to spend two evenings at my house, to pay me three visits, when each of her moments could be so much better employed? She saw how touched I was by these favours, but she can tell you that I have always attributed them to the intention she had of doing what she believed would be agreeable to you. I found her charming, and I quite agree with what you and the abbé have often told me of her eloquence¹: nobody has more ease, clarity and energy, and less prolixity. Do not expect, dear grand'maman, that I can speak to you of anything else today. She told me yesterday that the grand-papa had written to her that you were much better; but this word *better* supposes that you are not yet very well: I am in the greatest anxiety. The quantity of company you are about to have, the comedies in which you are to act, alarm me extremely. Give up, I conjure you, the plan of being an actress; you would not stand that fatigue. I beg the big abbé to join me, and I intercede with the grand-papa to make you give up this enterprise.
+
+Do you know, dear grand'maman, that I am not pleased with you, and that I am very displeased with the abbé? It is a thousand years since I had news of either of you. I attribute this silence to the shortage of occasions; they are going to be very plentiful in future, and I fully hope I shall notice it, and that you will engage the abbé to give me, at least once every week, news of you. I beg you, dear grand'maman, to embrace the grand-papa for me. Madame de Grammont has taken on the same commission. That makes two embraces; I should like to add a third, and that it could be in person.
+
+*Notes, p. 437 (editor).* 1. This natural eloquence did not disarm the executioners when she pleaded so touchingly the cause of her old friend, Madame du Châtelet, before the revolutionary tribunal.
+
 ## Status
 
-Pages read from images: printed pp. 412-436 (leaves 418-442). Pp. 412-413 belong to the previous helper's letter and were read only to orient; nothing from them is translated. Letters translated: CCCCLXXXVI (486, p. 414) to DI (501, p. 434-436). Letter DI is complete (ends on p. 436). All footnotes on these pages are included except those printed on pp. 412-414 above the first heading (not mine).
+Pages read from images: printed pp. 412-437 (leaves 418-443). Pp. 412-413 belong to the previous helper's letter and were read only to orient; nothing from them is translated. Letters translated: CCCCLXXXVI (486, p. 414) to DII (502, heading p. 436, ends p. 437). The next letter, DIII (p. 438), belongs to the next file. All footnotes on these pages are included except those printed on pp. 412-414 above the first heading (not mine).
+
+Second pass: 23 Dec 2026, pages 414-436 compared with images (and p. 437 for the end of Letter DII). Corrections made: 2. (1) Letter DII (502, heading on p. 436, runs to p. 437) was missing; added, with its footnote. (2) Spelling "Bouflers" corrected to "Boufflers" in Letter 489. Source line and this Status updated (the first pass stopped at DI). No sense errors, wrong speakers, wrong dates or misnumbered footnotes found in Letters 486-501; first and last letters complete.
 
 Uncertain readings:
 1. Letter 487 (p. 417): "celui de la princesse" translated "that of the princess", taken as the almoner's post (the same sentence names the comtesse d'Artois's household); the French does not say which post.
-2. Letter 488: "elle est dans son temps; il n'a avancé que de trois jours" (Letter 492, p. 422) rendered as the little saint's monthly period, which came three days early; this is my reading of an oblique phrase.
+2. Letter 492 (p. 422): "elle est dans son temps; il n'a avancé que de trois jours" rendered as the little saint's monthly period, which came three days early; my reading of an oblique phrase.
 3. Letter 490 (p. 420): "éveiller ceux qu'elle va vous donner" rendered literally; the referent of "ceux" (regrets or pleasures) is unclear.
 4. Letter 491: heading date 25 May, but the text says "today, Saturday" (25 May 1773 was a Tuesday); printed as is, flagged in [O].
-5. Letter 498 (p. 430): "le chevalier de Chenau" and "M. le Prince" (unidentified, not annotated by the editor); "Chenau" read from a slightly blurred line.
-6. Letter 500 (p. 434): "M. son beau-frère" (Du Barry's brother-in-law) taken literally; the editor gives no identification. Also the announced epitaph of the king of Sardinia is not printed.
-7. Letter 487: Madame du Deffand calls the nine bowls "trois bols ... de chaque partie"; I followed her own correction at the end of the letter (nine bowls, three at a time).
-8. "Quinze-vingts" and the phrase "tutti quanti" are as printed; the gloss on the hospice is mine.
+5. Letter 498 (p. 430): "le chevalier de Chenau" and "M. le Prince" (unidentified, not annotated by the editor).
+6. Letter 500 (p. 434): "M. son beau-frère" (Du Barry's brother-in-law) taken literally; no identification. The announced epitaph of the king of Sardinia is not printed.
+7. Letter 487: "trois bols ... de chaque partie" vs her own correction (nine bowls, three at a time); followed the correction.
+8. "Quinze-vingts" and "tutti quanti" as printed; the gloss on the hospice is mine.
+9. Letter 489 (p. 419): "il croit que c'est elles qui l'ont indiqué" - "il" taken as the bishop of Senlis; ambiguous.
 
 Unreadable: nothing.
 
