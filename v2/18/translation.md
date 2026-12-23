@@ -8,9 +8,9 @@ Context (only what the letters and notes say): in spring 1773 the duchesse de Ch
 
 ## Letter CCCCLXX (470). From Madame du Deffand to the abbé Barthélemy. "Friday, 23 April 1773, at 6 in the morning" (as printed, p. 389)
 
-Mind that date, and judge my nights by it; my sleeplessness is unbearable. I don't know what to do about it. I am going to console myself by chatting with you for a few moments. I shan't write to grand'maman; I'll wait until I am in a better humour. I don't stand on so much ceremony with you. Do you know why? It is that you put yourself out less than grand'maman does, that I should make her sad, and that you, for your part, will not be embarrassed by my sulkiness.
+Mind that date, and judge my nights by it; my sleeplessness is unbearable. I don't know what to do about it. I am going to console myself by chatting with you for a few moments. I shan't write to grand'maman; I'll wait until I am in a better humour. I don't stand on so much ceremony with you. Do you know why? It is that you let yourself be affected less than grand'maman does, that I should make her sad, and that you, for your part, will not be embarrassed by my sulkiness.
 
-I received, by the incomparable, the letters of grand'maman and yours. How is it that you give me no account of anything: of the people who come and go at Chanteloup, of what is done there, of what is said there? Such reports would make up for the real presence. I am flattered by being told that I am wished for there, and I try to persuade myself that it might not be impossible; but sleep must return, and bring strength with it; as for the will and the desire, do not doubt them.
+I received, by the incomparable, the letters of grand'maman and yours. How is it that you give me no account of anything: of the people who come and go at Chanteloup, of what is done there, of what is said there? Such reports would make up for the real presence. I am flattered by being told that my presence there would be wished for, and I try to persuade myself that it might not be impossible; but sleep must return, and bring strength with it; as for the will and the desire, do not doubt them.
 
 I have seen all the returning travellers: the chevalier de Boufflers, the incomparable, M. de Stainville, M. de Trudaine; all were pleased with grand'maman's health. M. de Stainville leaves on Saturday, the chevalier on Monday. Nothing is talked of here but marriages; there have already been eight or ten this week. I refer you to the gazette. Madame Boucault's, they say, is for next week. There is a murmur of another for the first days of next month; it will be more illustrious, although the name is almost the same: one must remove an S and a T from the name of Madame Boucault's intended. It is a sort of badly-put logogriph: that is the effect of insomnia.¹
 
@@ -60,7 +60,7 @@ Grand'maman intended to write to you as soon as I should have no more fever, and
 
 I am not reproaching you, dear grand'maman. I know that there are times of sterility, that our soul may be compared to the trees, that it undergoes, as they do, various changes; but I find that yours is too long without turning green again. I would have it put out leaves, or have it make some grow on its great oak. I send you mine such as they are, dead leaves in appearance, but they are leaves all the same, and the tribute of my season. All this gibberish means that I should like to have letters of yours, that I receive none, and that I overwhelm you with mine.
 
-I congratulate you on the arrival of the maréchale de Luxembourg. I flatter myself that I am not ill with her, and she is on the best of terms with me. I owe her the testimony that you are unravelled, judged and felt by her as perfectly as by anyone whatever, and that she always speaks to me of you in a manner which fully satisfies me.
+I congratulate you on the arrival of the maréchale de Luxembourg. I flatter myself that I am not on bad terms with her, and she is on the best of terms with me. I owe her the testimony that you are unravelled, judged and felt by her as perfectly as by anyone whatever, and that she always speaks to me of you in a manner which fully satisfies me.
 
 You may well believe that I should not venture to write you news today; she is much better placed than I to know it. I will only tell you that it is claimed that M. and madame de Bourbon-Busset agree to live together like Joseph and Mary.
 
@@ -91,7 +91,7 @@ The marriage of madame de Montesson is still talked of; madame la maréchale kno
 
 ## Letter CCCCLXXIV (474). From the duchesse de Choiseul to Madame du Deffand. "At Chanteloup, this 2 May 1773" (p. 396)
 
-I deserve all your reproaches, my dear petite-fille, I own my fault and ask your pardon; it is a thousand years since I wrote to you, I am well aware of it; I shall tell you all the reasons in my next letter, but I have no time today, because dinner is served, and the post is about to leave, and I do not want to leave you any longer in anxiety about the abbé, who has the tertian fever, as you will perhaps have learned. This fever is very mild, hardly makes him suffer, and the doctors regard it as a great benefit to his health; he was yesterday at his fifth fit, which he had only through his own fault, through the imprudence of having mounted a horse; the preceding one had been so faint that it was thought it would be the last. Today is his good day, and he has taken advantage of it to take physic; he will perhaps give you news of himself the first time, but I shall certainly not fail to do so. In the meantime, my dear petite-fille, I embrace you with all my heart.
+I deserve all your reproaches, my dear petite-fille, I own my fault and ask your pardon; it is a thousand years since I wrote to you, I am well aware of it; I shall tell you all the reasons in my first letter, but I have no time today, because dinner is served, and the post is about to leave, and I do not want to leave you any longer in anxiety about the abbé, who has the tertian fever, as you will perhaps have learned. This fever is very mild, hardly makes him suffer, and the doctors regard it as a great benefit to his health; he was yesterday at his fifth fit, which he had only through his own fault, through the imprudence of having mounted a horse; the preceding one had been so faint that it was thought it would be the last. Today is his good day, and he has taken advantage of it to take physic; he will perhaps give you news of himself the first time, but I shall certainly not fail to do so. In the meantime, my dear petite-fille, I embrace you with all my heart.
 
 ## Letter CCCCLXXV (475). From the abbé Barthélemy to Madame du Deffand. "Tuesday, 4 May 1773" (p. 397)
 
@@ -141,7 +141,7 @@ I shall write to grand'maman tomorrow.
 
 ## Letter CCCCLXXVIII (478). From Madame du Deffand to the duchesse de Choiseul. "This Saturday, 8 May 1773" (pp. 402-403)
 
-The abbé had announced a letter from you to me; it has not yet arrived. I warn it, to hasten it. I know that you are well, that you look well, that you are not growing thin, that you have no cold, in spite of the bizarre disorder of the season. Is it as cold at Chanteloup as in Paris? everyone here is catching cold, everyone has tertian fever, and those who are not ill, in spite of hoar-frosts and ice, are making ready to leave for their country houses. It is on Sunday that the petite sainte sets out, you will not see her before Friday or Saturday; I should have dearly liked to be able to embark with her, keep her company, enjoy her own, arrive with her at your side, find ourselves, the one at your right, the other at your left, and have the great abbé facing us. But that is not how one passes one's life, it is filled only with separations, with privations, with regrets, with impotent wishes and desires, with griefs, bitterness and anxiety. It is this last state that torments me most today; I shall be delivered from it only when the abbé is delivered from his fever; I am tormented by it from my own interest and from yours. I do not know which prevails in me, my own friendship or that which you have for him. I explain myself badly, but you are too full of feeling not to understand me.
+The abbé had announced a letter from you to me; it has not yet arrived. I warn it, to hasten it. I know that you are well, that you look well, that you are not growing thin, that you have no cold, in spite of the bizarre disorder of the season. Is it as cold at Chanteloup as in Paris? everyone here is catching cold, everyone has tertian fever, and those who are not ill, in spite of hoar-frosts and ice, are making ready to leave for their country houses. It is on Sunday that the petite sainte sets out, you will not see her before Friday or Saturday; I should have dearly liked to be able to embark with her, keep her company, enjoy hers [her company], arrive with her at your side, find ourselves, the one at your right, the other at your left, and have the great abbé facing us. But that is not how one passes one's life, it is filled only with separations, with privations, with regrets, with impotent wishes and desires, with griefs, bitterness and anxiety. It is this last state that torments me most today; I shall be delivered from it only when the abbé is delivered from his fever; I am tormented by it from my own interest and from yours. I do not know which prevails in me, my own friendship or that which you have for him. I explain myself badly, but you are too full of feeling not to understand me.
 
 M. de Beauvau's fit took him yesterday about ten or eleven in the evening; I could not resolve to go to his house where one finds a full court; I fear and I hate society. Ah! my grand'maman, how I regret the little apartment, the little committees! The post hour presses. Adieu.
 
@@ -175,7 +175,7 @@ It is to be, tomorrow, the end of the world, according to the prediction of M. d
 
 When you receive this letter, you will be with the petite sainte; you will give me her news, I beg you; I am anxious about her journey.
 
-I shall write to the abbé immediately; I shall do his commission for M. de Rhodez when I see him, and I undertake to pay it. To employ me is to oblige me; one of my greatest misfortunes is idleness. I cannot make a resource of gossiping; the only one I have is my unravelling. As for reading, it is no use to me any more; I find not a book which pleases me; are you not the same, dear grand'maman? You are still much more difficult than I, and that is in order; but you love and you are loved. This happiness is the true one and stands in place of all the others, I can know it only through you.
+I shall write to the abbé immediately; I shall do his commission for M. de Rhodez when I see him, and I undertake to pay it. To employ me is to oblige me; one of my greatest misfortunes is idleness. I cannot make a resource of dawdling about; the only one I have is my unravelling. As for reading, it is no use to me any more; I find not a book which pleases me; are you not the same, dear grand'maman? You are still much more difficult than I, and that is in order; but you love and you are loved. This happiness is the true one and stands in place of all the others, I can know it only through you.
 
 When you have seen M. Francis, you will tell me the judgment you form of him. I should like it to conform to mine, he is a very gallant man and very frank.
 
@@ -277,19 +277,22 @@ p. 414: 1. Lady Georgina Spencer, later duchess of Devonshire. [Note to "figure 
 
 ## Status
 
+Second pass: 23 Dec 2026, pages 389-414 compared with images (leaves 395-420). 6 corrections: Letter 470 "put yourself out" -> "let yourself be affected" (s'affecter) and "wished for there" -> "my presence there would be wished for"; Letter 473 "not ill with her" -> "not on bad terms with her"; Letter 474 "next letter" -> "first letter" (dans ma première lettre); Letter 478 "enjoy her own" -> "enjoy hers [her company]"; Letter 481 "gossiping" -> "dawdling about" (baguenauder). Letter boundaries checked: 470 complete from p. 389, 485 complete through p. 414, none missing; Letter 486 begins mid-p. 414 and is outside the range. Footnote numbering and dates match the images. Remaining uncertainty is in the list below.
+
 Pages read from images: printed pp. 389-414 (leaves 395-420), i.e. the whole range 389-411 plus the continuation of Letter 485 to p. 414. The page 389 opening (end of the preceding letter, CCCCLXIX) is skipped as instructed. Letters covered: CCCCLXX-CCCCLXXXV (470-485).
 
 Uncertain readings and doubtful renderings:
 1. Letter 470, the logogriph (remove an S and a T): I follow the editor's note; I have not tried to explain the joke beyond it.
 2. Letter 476, "déboucautée / emboucauté / encanaillé": puns, rendered by leaving the French; sense of the first two is only guessed (de- and em-bouche from the name Boucault).
 3. Letter 476, "qui n'est point à mon ton" (Du Barry): rendered literally.
-4. Letter 478, "jouir de la sienne": I took it to mean enjoying the petite sainte's (company); rendering "her own" is obscure.
+4. Letter 478, "jouir de la sienne": rendered "enjoy hers [her company]" (the petite sainte's); the noun is understood, not printed.
 5. Letter 479, "ma maussaderie" and "une petite jeunesse": rendered "sulkiness", "little youngster".
 6. Letter 480, "le vent de ses petites incommodités": rendered "nothing irritates her like talk of her little indispositions" in sense; literally "the wind of". See smoothing note below.
 7. Letter 481, "C'est m'obliger que de m'employer": sense "to employ me is to oblige me".
 8. Letter 484, "M. Tissot": printed so, no editor's note.
 9. Letter 485, "l'article du dauphin": the sense (rumour of the dauphin's affair / an operation) is not explained by the editor.
-10. Names printed without identification and left as printed: Ribot, Francis, Beliardi, Greville, Rhodez, d'Onezan.
+10. Letter 485, "on l'a mis enfin au quinquina, il a commencé avant-hier au soir": the French does not say whether "him" is the abbé or M. de Beauvau (Letter 486, outside this range, suggests quinquina was only now being decided for both); left ambiguous as printed.
+11. Names printed without identification and left as printed: Ribot, Francis, Beliardi, Greville, Rhodez, d'Onezan.
 
 Nothing unreadable. The footnote number in the page-image of p. 390 is clear; p. 391 note numbers 1 and 2 are clear.
 
