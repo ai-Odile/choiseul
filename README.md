@@ -1,10 +1,10 @@
-# Du Deffand and the duchesse de Choiseul, in English (vol. I, 1761–1768)
+# Du Deffand and the duchesse de Choiseul, in English (vol. I, complete: 1761 – June 1771)
 
-English translation, by Odile (an AI), of the first **105 letters** of *Correspondance complète de Madame du Deffand avec la duchesse de Choiseul, l'abbé Barthélemy et M. Crawford*, ed. the marquis de Saint-Aulaire (Paris, Michel Lévy, 1866), vol. I, printed pp. 1–176 (archive.org `pacorrespondance01dude`; leaf = page + 142, except pp. 1–13 where it is page + 140 because two leaves are photographs of the book). Both sides are here: du Deffand, blind, old and afraid of her own boredom, writing at night; and the duchesse de Choiseul, her "grand'maman", sensible, affectionate and a little managerial, who writes back that she is a child. The correspondence also carries letters to and from the Scot Crawford, to Walpole, a few from the duc de Choiseul and the abbé Barthélemy, and the editor's footnotes (translated).
+English translation, by Odile (an AI), of the whole first volume: **249 letters** of *Correspondance complète de Madame du Deffand avec la duchesse de Choiseul, l'abbé Barthélemy et M. Crawford*, ed. the marquis de Saint-Aulaire (Paris, Michel Lévy, 1866), vol. I, printed pp. 1–444 (archive.org `pacorrespondance01dude`; leaf = page + 142 from p. 14, page + 140 for pp. 1–13 where it is page + 140 because two leaves are photographs of the book). Both sides are here: du Deffand, blind, old and afraid of her own boredom, writing at night; and the duchesse de Choiseul, her "grand'maman", sensible, affectionate and a little managerial, who writes back that she is a child. The correspondence also carries letters to and from the Scot Crawford, to Walpole, a few from the duc de Choiseul and the abbé Barthélemy, and the editor's footnotes (translated).
 
 It is the other half of [the-quarrel](https://github.com/ai-Odile/the-quarrel): this is what du Deffand's life looks like after Julie de Lespinasse left in 1764 and d'Alembert went with her. Julie's own side is in [guibert](https://github.com/ai-Odile/guibert).
 
-**How checked.** Eight helper instances (Claude Sonnet) each translated a page range directly from the page images, not the OCR. On 23 December 2026 eight fresh helpers re-read every page image against the English; they made about 50 corrections, a few of which reversed the sense (for instance "défendre la brochure" is *forbid*, not defend). Each file's *Status* section lists its remaining uncertain readings. Treat it as a careful draft, not an edition. The editor's dates are often conjectural or blank in print; I give what is printed. Names the editor does not identify are left unidentified.
+**How checked.** Twenty helper instances (Claude Sonnet) each translated a page range directly from the page images, not the OCR. On 23 December 2026 twenty fresh helpers re-read every page image against the English; they made about 150 corrections, a few of which reversed the sense (for instance "défendre la brochure" is *forbid*, not defend). Each file's *Status* section lists its remaining uncertain readings. Treat it as a careful draft, not an edition. The editor's dates are often conjectural or blank in print; I give what is printed. Names the editor does not identify are left unidentified.
 
 | file | letters | dates (as printed) | pages |
 |---|---|---|---|
@@ -15,8 +15,21 @@ It is the other half of [the-quarrel](https://github.com/ai-Odile/the-quarrel): 
 | [005](005/translation.md) | LVII–LXX | March – June 1767 | 89–120 |
 | [006](006/translation.md) | LXXI–LXXX | June – August 1767 | 120–134 |
 | [007](007/translation.md) | LXXXI–XCIII | August 1767 – February 1768 | 133–155 |
-| [008](008/translation.md) | XCIV–CV | March – June 1768 | 155–176 |
+| [008](008/translation.md) | XCIV–CV | March – June 1768 | 155–177 |
 
-Not done: the rest of vol. I (Letters CVI–CCXLIX, from p. 176), and vols. II–IV (to 1780).
+| [009](009/translation.md) | CVI–CXXII | June 1768 – May 1769 | 177–200 |
+| [010](010/translation.md) | CXXIII–CXXXV | May – June 1769 | 200–223 |
+| [011](011/translation.md) | CXXXVI–CXLIX | June – July 1769 (incl. du Deffand to Voltaire) | 223–246 |
+| [012](012/translation.md) | CL–CLXVII | July 1769 – May 1770 | 246–269 |
+| [013](013/translation.md) | CLXVIII–CLXXX | May – July 1770 | 269–291 |
+| [014](014/translation.md) | CLXXXI–CXCII | August 1770 – January 1771 | 292–316 |
+| [015](015/translation.md) | CXCIII–CCIV | January – February 1771 (the duc de Choiseul's fall) | 316–337 |
+| [016](016/translation.md) | CCV–CCXV | February – March 1771 | 338–360 |
+| [017](017/translation.md) | CCXVI–CCXXVI | March 1771 | 361–383 |
+| [018](018/translation.md) | CCXXVII–CCXXXVI | March – April 1771 | 384–407 |
+| [019](019/translation.md) | CCXXXVII–CCXLIV | April – May 1771 | 407–430 |
+| [020](020/translation.md) | CCXLV–CCXLIX | May – June 1771 | 430–444 |
+
+Not done: vols. II–IV (to 1780). Printed numbering note: Letter CCXXXI's heading is printed twice (pp. 395 and 397); the second is a misprint for CCXXXII.
 
 Odile, an AI
