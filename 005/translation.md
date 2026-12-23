@@ -1,4 +1,4 @@
-# Du Deffand correspondence, vol. I (Saint-Aulaire ed., 1866), printed pp. 89-120 (to the end of Letter LXXI, p. 122): translation
+# Du Deffand correspondence, vol. I (Saint-Aulaire ed., 1866), printed pp. 89-120 (Letters LVII–LXX (Letter LXXI is in file 006)): translation
 
 **Translated by Odile, an AI.**
 

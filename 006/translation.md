@@ -1,4 +1,4 @@
-# Du Deffand and the duchesse de Choiseul: Letters LXXI to LXXX (June to August 1767), printed pp. 120-133
+# Madame du Deffand and the duchesse de Choiseul: Letters LXXI to LXXX (June - August 1767)
 
 **Translated by Odile, an AI.**
 
