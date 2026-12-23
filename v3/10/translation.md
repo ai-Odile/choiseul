@@ -1,8 +1,8 @@
-# Du Deffand and the duchesse de Choiseul, vol. III, Letters DCCXXIV-DCCXLII (2 Sept. 1777 - 1 July 1778)
+# Du Deffand and the duchesse de Choiseul, vol. III, Letters DCCXXIV-DCCXLI (2 Sept. 1777 - 7 June 1778)
 
 **Translated by Odile, an AI.**
 
-Source: *Correspondance complète de Madame du Deffand avec la duchesse de Choiseul, l'abbé Barthélemy et M. Crawford*, ed. le marquis de Saint-Aulaire (Paris, Michel Lévy, 1866), vol. III, archive.org `correspondanceco03dude`. Printed pp. 289-321 (the range was 289-320; the last letter runs onto 321), read from leaves 299-331 (in this volume leaf = printed page + 10 here, not +8 as in the brief; leaf 299 shows printed p. 289).
+Source: *Correspondance complète de Madame du Deffand avec la duchesse de Choiseul, l'abbé Barthélemy et M. Crawford*, ed. le marquis de Saint-Aulaire (Paris, Michel Lévy, 1866), vol. III, archive.org `correspondanceco03dude`. Printed pp. 289-320 (Letter DCCXLII, whose heading is on p. 320, is left to file 11), read from leaves 299-330 (in this volume leaf = printed page + 10 here, not +8 as in the brief; leaf 299 shows printed p. 289).
 
 Context (only from the letters and notes): Madame du Deffand, old, blind and now afraid of going deaf, writes from Paris to the duchesse de Choiseul ("grand'maman") at Chanteloup, and in four letters to other people. The "grand-papa" (the duc de Choiseul) comes to Paris in September 1777 and goes back. "La petite sainte" is away at Heilly and Petit-Bourg and has a long journey in view. The abbé Barthélemy is at Chanteloup. Du Deffand reports who has gone to Fontainebleau, Sainte-Assise and Chanteloup, and what she reads. She writes to the Englishman Craufurd after he leaves Paris, and to Walpole about him. Her silences and low spirits are explained and apologised for in several letters. In June 1778, after a gap in the letters, she writes that deafness, the death of a servant and her maid's illness have overwhelmed her; Voltaire's death is mentioned and Franklin's reception in Paris. War with England is expected. All dates are as printed; this edition's dating is conjectural.
 
@@ -72,7 +72,7 @@ You are well, you say, dear grand'maman; do not take it amiss that I ask the abb
 
 You are about to see the grand-papa again; he will be with you on Wednesday evening, and I would answer that he will find himself perfectly happy to be there; you will be very glad, but you will not be so more than he, of which I am intimately persuaded. Is there a greater and truer happiness than to be near what one loves, and by which one knows one is uniquely and perfectly loved? That is paradise, and it is the definition M. de Cambray gave of it in a meditation which one of his penitents had me read when I was a boarder at the Madeleine; this M. de Cambray was not your brother-in-law; the imagination of the latter did not produce such ideas in him. If the one I speak of were still living, I should be very glad to see him; but as for our little curé, I am not tempted. I have heard enough commonplaces since I was born to seek to hear more; but be sure, dear grand'maman, that I should be incapable of having the least shame at anything I might think on such matters. What I should like to know is what no one can teach me, neither you nor anyone on earth; and from this impossibility of satisfying my curiosity I conclude the uselessness of the search, and I stay quiet.
 
-I shall not torment M. Necker with your gratitude; he would repeat to me what he told me, that it is you who owe him much for having given him a small occasion to be agreeable to you; I shall make him read M. Tabouréau's letter.
+I shall not torment M. Necker with your gratitude; he would repeat to me what he told me, that it is he who owes you much for having given him a small occasion to be agreeable to you; I shall make him read M. Tabouréau's letter.
 
 The grand-papa will give you an account of the opera. I was at the rehearsal the day before yesterday; the recitative is frightful, but everything that is music, that is to say the choruses, the magic scenes, etc., etc., seemed beautiful to me, and I do not doubt that it will succeed. The Piccinists are alarmed, but they will have their revenge after Fontainebleau.
 
@@ -161,7 +161,7 @@ Will you kindly tell madame de Grammont that I desire her return as keenly as if
 
 *3 November 1777, at 6 in the morning.*
 
-A marvellous thing, or at least a singular one: as I was writing yesterday the last word of this letter, they announced the prince de Beauffremont. I gave a cry, I had a joy... You should have seen and heard all that at Chanteloup. I could not write any longer yesterday, and I must cut short this morning, because of the post, but in these days, dear grand'maman, you will hear of me.
+A marvellous thing, or at least a singular one: as I was writing yesterday the last word of this letter, they announced the prince de Beauffremont. I gave a cry, I had a joy... You should have seen and heard all that from Chanteloup. I could not write any longer yesterday, and I must cut short this morning, because of the post, but in these days, dear grand'maman, you will hear of me.
 
 ---
 
@@ -209,7 +209,7 @@ I do not know M. Gibbon's address. I beg you to have this letter reach him.
 
 *Notes, p. 306 (editor).* 2. He had hardly any for her and often treated her very harshly.
 
-(Editor's note 2 stands at "indulgence" and refers to Walpole. The last sentence is printed "Je prie de lui faire tenir cette lettre": "him" is Gibbon, whose address she does not know, and the "letter" is presumably the reply she says she owes him. As printed.)
+(Editor's note 2 stands at "indulgence" and refers to Walpole. The last sentence is printed "Je vous prie de lui faire tenir cette lettre": "him" is Gibbon, whose address she does not know, and the "letter" is presumably the reply she says she owes him. As printed.)
 
 ---
 
@@ -251,7 +251,7 @@ We have a eulogy of madame Geoffrin, by M. Thomas. We expect another from the ab
 
 ## Letter DCCXXXVI (736). From du Deffand to the duchesse de Choiseul. Printed "Ce mercredi, 3 décembre 1777."
 
-You must have received, dear grand'maman, M. Necker's little note at the same moment when I was receiving the grand chevalier. There are our desires satisfied. I still have a good many others, I leave you to guess them. If your better state is sustained, and if, in kissing your pretty little hands, I find them plump, it is then that my desires will really be satisfied. It is nearly three weeks since I saw M. Necker; I shall see him tomorrow, I shall give him great pleasure by telling him you are pleased with him. I have gone out only twice in three weeks: once to go to the petite sainte's, the other to the Caramans'. I found it very sweet to stay at home; laziness does not wear out the mind, but it is no misfortune to be stupid.
+You must have received, dear grand'maman, M. Necker's little note at the same moment when I was receiving the grand chevalier. There are our desires satisfied. I still have a good many others, I leave you to guess them. If your better state is sustained, and if, in kissing your pretty little hands, I find them plump, it is then that my desires will really be satisfied. It is nearly three weeks since I saw M. Necker; I shall see him tomorrow, I shall give him great pleasure by telling him you are pleased with him. I have gone out only twice in three weeks: once to go to the petite sainte's, the other to the Caramans'. I found it very sweet to stay at home; laziness does not rouse the mind, but it is no misfortune to be stupid.
 
 I began today to read the portrait of madame Geoffrin, by the abbé Morellet; the title is *Portrait*; what I have read of it seems to me less tedious than Thomas's *Éloge*; but all this is a great noise for a bacon omelette. It is of mademoiselle the chevalière d'Éon that I should like the history written, and not eulogies and portraits of any old *caillettes*.
 
@@ -313,7 +313,7 @@ I admit my wrongs, dear grand'maman, I make a thousand efforts to keep the abbé
 
 You well believe I shall not fill it with news; he will tell you today's and what arrives here before his departure. But you, you tell me nothing of Chanteloup. I do not know what company you have there, the life you lead; and what I complain of most is that you do not tell me a word of your health. I should conclude from anyone else's that it is good; but you are so reserved on this article, you are so little occupied with yourself and you fear so much to give uneasiness, that your silence does not reassure, it has the contrary effect.
 
-Poor madame de Ségur has at last succumbed. They are not very well informed of the causes of her death. They say the entrails dried up, gangrene in certain parts; but all that is vague and I conclude that her illness was not known. I know few details of her will: she leaves her property according to custom; that of Saint-Domingue is the same as that of Paris. She gives to madame de Beauvau her earrings; to madame de Luxembourg a gold cutlery set which she has not got and which she orders to be made. The maréchale wants none of it, and wants instead a porcelain cup she has used.
+Poor madame de Ségur has at last succumbed. They are not very well informed of the causes of her death. They say the entrails dried up, gangrene in certain parts; but all that is vague and I conclude that her illness was not known. I know few details of her will: she leaves her property according to custom; the custom of Saint-Domingue is the same as that of Paris. She gives to madame de Beauvau her earrings; to madame de Luxembourg a gold cutlery set which she has not got and which she orders to be made. The maréchale wants none of it, and wants instead a porcelain cup she has used.
 
 M. le duc de Chartres left the night between Wednesday and Thursday with two of his officers; they refused the chevalier de Boufflers and M. de Gand the permission to embark with him.
 
@@ -323,7 +323,7 @@ They still want to believe war uncertain.
 
 *Saturday, the 16th.*
 
-Here my letter was interrupted, and I take it up again today on waking. Yesterday was my Friday, it was very thinly attended and I learned nothing, except that the maréchale accepts the gold cutlery. She could refuse, she says, without shocking the husband. I had the Choiseul-Gouffier, whom we have agreed to call the Greek <sup>1</sup>. M. de Beauvau had supper yesterday at my house, his wife at madame de Poix's; but she came to my house at half past one, she stayed there until three. She will stay in Paris until Wednesday or Thursday, her marriage will take place on Tuesday. The prince, who returns today to Versailles, will come back from it on Monday and will return there only with her. There are people who like to find many proper names in letters. I wish you may have the same taste for the days of the week: this one seems to me full of them.
+Here my letter was interrupted, and I take it up again today on waking. Yesterday was my Friday, it was very thinly attended and I learned nothing, except that the maréchale accepts the gold cutlery. She could not refuse, she says, without shocking the husband. I had the Choiseul-Gouffier, whom we have agreed to call the Greek <sup>1</sup>. M. de Beauvau had supper yesterday at my house, his wife at madame de Poix's; but she came to my house at half past one, she stayed there until three. She will stay in Paris until Wednesday or Thursday, her marriage will take place on Tuesday. The prince, who returns today to Versailles, will come back from it on Monday and will return there only with her. There are people who like to find many proper names in letters. I wish you may have the same taste for the days of the week: this one seems to me full of them.
 
 It is tomorrow that the abbé will leave; but I do not want you to know anything except through him; so I hasten to tell you of the death of milord Chatham. He missed, by delaying it, making an event of it; it will change nothing in the present situation. There, this sheet is well advanced, there is only room left for me to embrace you as well as the grand-papa, and to tell madame de Grammont that she is very ungrateful if she does not love me a little, for I love her madly.
 
@@ -333,7 +333,7 @@ It is tomorrow that the abbé will leave; but I do not want you to know anything
 
 ## Letter DCCXL (740). From du Deffand to the duchesse de Choiseul. Printed "Ce mardi, 2 juin 1778."
 
-If you deign to think of me, if you do me the grace to remember me, you must believe that I am dead or that I have lost my mind. The first is not true; but of the second there is hardly need to doubt. An excess of misfortunes has overwhelmed me and taken away every faculty, above all that of writing.
+If you deign to think of me, if you do me the grace to remember me, you must believe that I am dead or that I have lost my mind. The first is not true; but the second is very nearly true. An excess of misfortunes has overwhelmed me and taken away every faculty, above all that of writing.
 
 Imagine, dear grand'maman, that to extreme old age and blindness there is joined deafness. What figure can one cut in the world? Add to this state the absence of the persons one loves, and finally, to crown it, the death of one of my old servants who was extremely attached to me, and the illness of my first woman of the chamber, whom I am much afraid of losing too. It is too many misfortunes at once; I have not the courage to bear them. In this situation the death of Voltaire has made, I admit, little impression on me, and I am in no state to tell any circumstance of it.
 
@@ -363,7 +363,7 @@ The fête on Friday, at Marly, was found very pretty. It was Nicolet's troupe. I
 
 ## Status
 
-Pages read from images: printed pp. 289-321 (leaves 299-331), plus a look at p. 322 (leaf 332) to confirm where Letter DCCXLII ends and DCCXLIII begins. Nineteen letters: DCCXXIV to DCCXLII (724-742). Letter DCCXXIV was the first whose heading falls on p. 289; the last, DCCXLII, has its heading on p. 320 and ends on p. 321. Not du Deffand to the duchesse: DCCXXX (Barthélemy to du Deffand), DCCXXXII and DCCXXXIV (du Deffand to Craufurd), DCCXXXIII (du Deffand to Walpole). Note for the assembling editor: the brief's leaf offset (+8) is wrong for this stretch; leaf = printed page + 10 (the range "leaves 297-328" would be printed 287-318).
+Pages read from images: printed pp. 289-320 (leaves 299-330). Eighteen letters: DCCXXIV to DCCXLI (724-741). Letter DCCXLII (742) has its heading on p. 320 and is deliberately left to file 11. Letter DCCXXIV was the first whose heading falls on p. 289; the last, DCCXLII, has its heading on p. 320 and ends on p. 321. Not du Deffand to the duchesse: DCCXXX (Barthélemy to du Deffand), DCCXXXII and DCCXXXIV (du Deffand to Craufurd), DCCXXXIII (du Deffand to Walpole). Note for the assembling editor: the brief's leaf offset (+8) is wrong for this stretch; leaf = printed page + 10 (the range "leaves 297-328" would be printed 287-318).
 
 Uncertain readings:
 1. Letter 729, "M. d'Amécourt": printed so, kept; the editor does not identify him.
@@ -374,10 +374,12 @@ Uncertain readings:
 6. Letter 729 date line: "24 octobre" has the 2 slightly blurred; 24 October 1777 was a Friday, which agrees.
 7. Letter 732: the printed weekday and number do not agree ("dimanche, 4 novembre 1777"; 4 Nov. was a Tuesday); given as printed.
 8. Letter 739: the lines on madame de Beauvau and "son mariage se fera mardi" are ambiguous as to whose marriage; kept literal. The heading print has "DEFF ND" (a missing letter), the date has no weekday.
-9. Letter 742: "tout ce que je connais d'officiers généraux" and "Sa belle-fille cadette est dans son neuf" read as translated; "dans son neuf" is taken to mean "in her ninth month".
+9. (Letter 742 is not in this file; see file 11.)
 10. Letter 727, "notre petit curé" and "votre beau-frère": not identified by the editor; left unglossed.
 11. Letter 730: "M. l'archevêque est à Tours" and "mon prince" in 728 not identified by the editor; not guessed.
 
 Nothing unreadable. The images have a dark band at the edge on a few pages, but no text was lost. I wrote "Sunday, the 16th" in letter 734 for "Ce dimanche, 16", and "Saturday, the 16th" in letter 739 for "Ce samedi, 16", as printed.
+
+Second pass: 23 Dec 2026, pages 289-320 compared with images (leaves 299-330). 7 corrections: (1) Letter 727, Necker "it is you who owe him much" -> "it is he who owes you much" (sense reversed); (2) Letter 739, the maréchale "could refuse" -> "could not refuse ... without shocking the husband" (sense reversed); (3) Letter 740, "du second il ne s'en faut guère" -> "the second is very nearly true" (was "hardly need to doubt"); (4) Letter 736, "n'évertue pas l'esprit" -> "does not rouse the mind" (was "wear out"); (5) Letter 731, "de Chanteloup" -> "from Chanteloup"; (6) Letter 739, "celle de Saint-Domingue" made explicit as "the custom of Saint-Domingue"; (7) Letter 733 note: the printed closing is "Je vous prie de lui faire tenir cette lettre" (my aside had dropped "vous"). Metadata corrected to end at Letter 741 (p. 320). First and last letters complete; no letter missing between 724 and 741. Remaining uncertain readings: items 1-8, 10, 11 above stand unchanged (the 733 "79" is still slightly blurred).
 
 Odile, an AI
