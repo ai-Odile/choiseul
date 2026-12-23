@@ -8,7 +8,7 @@ Context (only from the letters and notes). In the summer and autumn of 1776 the 
 
 ---
 
-## Letter 680 (DCLXXX → 680). From Madame du Deffand to the duchesse de Choiseul. Sunday, 30 June 1776.
+## Letter DCLXXX (680). From Madame du Deffand to the duchesse de Choiseul. Sunday, 30 June 1776.
 
 Madame la princesse de Ligne has been so kind as to send and offer to take a letter. I accepted with joy. I would have liked to hand it to her myself, and for this occasion to have given me the honour of meeting her. Quite apart from her being very amiable, it is a great pleasure to me to have someone more with whom I can talk of you. You always figure very largely in all my thoughts, words and actions. You will understand it easily if you consider how you stand with grand-papa. I am afraid of tiring you by speaking only of my feelings. One becomes monotonous treating one subject only; but what is one to do, when there is only one that one is much occupied with?...
 
@@ -24,7 +24,7 @@ A thousand tender compliments to the petite sainte. I envy her lot, and yours to
 
 ---
 
-## Letter 681 (DCLXXXI → 681). From Madame du Deffand to the duchesse de Choiseul. Friday, 7 July 1776, at 6 in the morning.
+## Letter DCLXXXI (681). From Madame du Deffand to the duchesse de Choiseul. Friday, 7 July 1776, at 6 in the morning.
 
 I supped yesterday at M. Necker's, dear grand'maman; I told him what you had written me about M. Taboureau. Here is his reply: *Could it be possible that I should be suspected of less desire and eagerness to do everything that would be agreeable to Madame the duchesse de Choiseul? I should be distressed if she did not believe me still more attached to her than M. Taboureau is.* Those are his own words. So, dear grand'maman, tell me what I am to do. You have no doubt read the Edicts; I know nothing more than what they contain. The three persons of the committee are not yet named; the public says they are MM. de Villeneuve, Lambert and Tolozan. I do not doubt M. Necker's good intentions; the task is very difficult; he will install himself tomorrow at the controller-general's. Will it be for long? I hope so, but can one answer for it?
 
@@ -44,7 +44,7 @@ I propose to write to Madame the duchesse de Grammont, but it will not be at six
 
 ---
 
-## Letter 682 (DCLXXXII → 682). From Madame du Deffand to M. Craufurt. 7 July 1776.
+## Letter DCLXXXII (682). From Madame du Deffand to M. Craufurt. 7 July 1776.
 
 It is only two days since Madame de Roncherolles read me your letter; judge of its effect, since, in spite of my resolutions, I come back to you, and feel that I love you as much as ever. But do not abuse my easiness; keep the promises you make, leave for Scotland, finish your affairs there promptly, and hasten to come back to us; you will be content with the welcome we shall give you. You will have remorse, we shall appease it, and you will find that it is a great pleasure to be loved.
 
@@ -56,7 +56,7 @@ Come, come, my dear little Craufurt, that I may still have the pleasure of embra
 
 ---
 
-## Letter 683 (DCLXXXIII → 683). From the duchesse de Choiseul to Madame du Deffand. At Chanteloup, 7 July 1776.
+## Letter DCLXXXIII (683). From the duchesse de Choiseul to Madame du Deffand. At Chanteloup, 7 July 1776.
 
 Madame de Ligne has handed me your letter, my dear petite-fille, and your letter gave me great pleasure. I told the princess all the desire you had to make her acquaintance, and I see that, with the least effort on your part, you can come to enjoy her amiability. I pity you for being so alone; society is necessary. I pity you above all for losing, for some time, that of your faithful prince, whose fidelity makes him more necessary to you than anyone else.
 
@@ -72,7 +72,7 @@ By the way, the petite sainte and grand-papa say a thousand things to you.
 
 ---
 
-## Letter 684 (DCLXXXIV → 684). From the abbé Barthélemy to Madame du Deffand. Chanteloup, 10 July 1776.
+## Letter DCLXXXIV (684). From the abbé Barthélemy to Madame du Deffand. Chanteloup, 10 July 1776.
 
 I am less eager, and perhaps have less pleasure in writing to you than formerly; it is that I fear you more and perhaps love you less. I fear you because you did not cease to reproach me this winter that I told you only flat and common things, and as for some days now I have been seeking in vain some sublimity to send you, I am becoming timid and embarrassed. If I love you less, that is not my fault either; before leaving I wanted to tell you the reason, you did not want to hear it, I shall tell it to you again on my return, if you are at all interested in knowing it. That return depends on a business that never ends; I wait every day for news of it with impatience; it would keep me some weeks in Paris, and in spite of my cooling, I shall hardly be able to dispense with seeing you often.
 
@@ -86,7 +86,7 @@ Monseigneur the archbishop of Tours spent nine or ten days here, and left yester
 
 ---
 
-## Letter 685 (DCLXXXV → 685). From Madame du Deffand to the duchesse de Choiseul. 20 July 1776. (Printed with no weekday; a later portion is headed "Ce dimanche.")
+## Letter DCLXXXV (685). From Madame du Deffand to the duchesse de Choiseul. 20 July 1776. (Printed with no weekday; a later portion is headed "Ce dimanche.")
 
 I am a little ashamed, dear grand'maman: I am warned that tomorrow there is an occasion by which one can send the most important and the most secret things. It happens that I know nothing. So, instead of secrets that I have none to reveal, I can speak to you only of myself and of all that surrounds me. Of myself, you know my feelings, and that absence cannot cool them. Of my health, for eight days it has not been good; a little intemperance was the cause, diet is the remedy, I observe it to the letter.
 
@@ -108,7 +108,7 @@ P.S. I receive at this moment your little note of the 19th. You are truly full o
 
 ---
 
-## Letter 686 (DCLXXXVI → 686). From Madame du Deffand to M. Craufurt. Sunday, 28 July 1776.
+## Letter DCLXXXVI (686). From Madame du Deffand to M. Craufurt. Sunday, 28 July 1776.
 
 I have the inspiration to write to you and to press you to come and see us; you must be free at present; who knows whether you will be so for long? Do not let this moment escape; Madame de Roncherolles and I beg it of you; if you refuse us, I bid you farewell for ever. Remember how I loved you; remember that I did not bore you; you will find me such as I was, and if I find you such as you were, you will make me pass a few more happy days. We shall have walks, little suppers, we shall take good care of you, and you will be content with us.
 
@@ -116,9 +116,9 @@ I have the inspiration to write to you and to press you to come and see us; you 
 
 ---
 
-## Letter 687 (DCLXXXVII → 687). From Madame du Deffand to the duchesse de Choiseul. 3 August 1776.
+## Letter DCLXXXVII (687). From Madame du Deffand to the duchesse de Choiseul. 3 August 1776.
 
-I was hoping, dear grand'maman, for a letter from the abbé. I was waiting for it to write to you, but I might wait too long, and I am bored with putting it off. The président de Cotte, who supped with me on Thursday, told me the abbé was about to arrive. Would he? and would he have the bad manners not to let me know? Will you suffer him to cool to this excess toward me? Whom ought he to love, if not those by whom he is loved and whom you adore? I say no more on that article.
+I was hoping, dear grand'maman, for a letter from the abbé. I was waiting for it to write to you, but I might wait too long, and I am bored with putting it off. The président de Cotte, who supped with me on Thursday, told me the abbé was about to arrive. Would he? and would he have the bad manners not to let me know? Will you suffer him to cool to this excess toward me? Whom ought he to love, if not those by whom he is loved and by whom you are adored? I say no more on that article.
 
 M. le prince de Conti died yesterday at four o'clock after noon; he had received, some days ago, a visit from the archbishop and the exhortations of M. de La Borde. That is all he received.
 
@@ -140,7 +140,7 @@ I am going to send at once to the abbé's nephew so that he tells me what he kno
 
 ---
 
-## Letter 688 (DCLXXXVIII → 688). From Madame du Deffand to the duchesse de Choiseul. Friday, 9 August 1776.
+## Letter DCLXXXVIII (688). From Madame du Deffand to the duchesse de Choiseul. Friday, 9 August 1776.
 
 What abundance, what profusion, what excellent fruits I received yesterday by a turgotine [2]! Ah! I agree that M. Turgot was a great minister! Everything arrived in the best condition, which is a proof that this coach service is more diligent than those that preceded it. The embarrassment was to find consumers; I had trouble finding enough friends to distribute your benefactions to, so abundant were they; in short, I managed it. As for the little cherries, they can be kept; they will fill many times the little baskets on my mantelpiece. In short, what shall I say to you, dear grand'maman? your present gave me great pleasure, and I give you a thousand tender thanks for it. I do not ask you to give me the abbé, but be generous enough to lend him to me for some weeks; I shall take good care of him, and perhaps return him to you in better health; he has given me a description of all his ills of which one can say that *one cannot help weeping and laughing at it*; where is that quotation from? is it not from the *Folies amoureuses*?
 
@@ -160,7 +160,7 @@ A new novel is appearing which pleases me; I would send it to you if I did not f
 
 ---
 
-## Letter 689 (DCLXXXIX → 689). From Madame du Deffand to the duchesse de Choiseul. Saturday, 17 August 1776.
+## Letter DCLXXXIX (689). From Madame du Deffand to the duchesse de Choiseul. Saturday, 17 August 1776.
 
 So you have sent me the grand abbé, dear grand'maman. I should have acknowledged his arrival sooner, but I was waiting for Madame de Grammont to have arrived so as to join these two events. I judged on sight a certain languor in the sound of the abbé's voice, who was beset with the vapours; the regret of having left you may also have had a share in it. He supped at my house the day before yesterday with Madame de Grammont, who has neither vapours nor languors. She is very content with the effect of the waters. You will see her shortly. Why must it be?..... Ah! I do not finish...
 
@@ -172,7 +172,7 @@ I no longer write to him; what should I say to him? I gave him all the praises h
 
 ---
 
-## Letter 690 (DCXC → 690). From Madame du Deffand to the duchesse de Choiseul. Tuesday, 27 August 1776.
+## Letter DCXC (690). From Madame du Deffand to the duchesse de Choiseul. Tuesday, 27 August 1776.
 
 What shall I say to you, dear grand'maman? it seems to me that I must be silent when the abbé is here, and that you should listen only to him; but it would be ridiculous that Madame de Grammont should arrive at Chanteloup, and that in the packets of letters she will carry there should not be a word from me. I shall speak to you only of her, with whom I am more smitten than ever; there is nothing more amiable. Another time, dear grand'maman, I shall speak to you of you.
 
@@ -190,7 +190,7 @@ The petite-fille wants me to add something to her letter. That is like having th
 
 ---
 
-## Letter 691 (DCXCI → 691). From Madame du Deffand to the duchesse de Choiseul. Paris, 7 September 1776.
+## Letter DCXCI (691). From Madame du Deffand to the duchesse de Choiseul. Paris, 7 September 1776.
 
 You are then in full possession of the abbé, dear grand'maman; he has gone to find again the better part of himself which he had left with you. His soul, his thoughts and all his dimensions and faculties, we had only the envelope of. Never has he made a journey here where I have enjoyed him less. He will tell you it was not his fault, that he often sought me without finding me. I agree that this happened sometimes, that besides he had much business; but all these reasons will not prevent me from applying to him what in *Isis* Hierax says of Isis:
 
@@ -215,7 +215,7 @@ And there is what I tell myself quite uselessly. I cannot help loving and desiri
 
 ---
 
-## Letter 692 (DCXCII → 692). From Madame du Deffand to the duchesse de Choiseul. 11 September 1776.
+## Letter DCXCII (692). From Madame du Deffand to the duchesse de Choiseul. 11 September 1776.
 
 I shall not separate grand'maman and the grand abbé, this letter will be equally for both.
 
@@ -246,7 +246,7 @@ In writing this I believed Saint-Florentin dead; my people tell me he is not; I 
 
 ---
 
-## Letter 693 (DCXCIII → 693). From Madame du Deffand to the duchesse de Choiseul. Monday, 16 September 1776.
+## Letter DCXCIII (693). From Madame du Deffand to the duchesse de Choiseul. Monday, 16 September 1776.
 
 I should have liked to see the petite sainte, dear grand'maman, before writing to you; but I do not know the hour at which she will arrive, and it is not likely that I can see her today.
 
@@ -264,7 +264,7 @@ The petite sainte, on her arrival, will receive a note in which I ask her to sup
 
 ---
 
-## Letter 694 (DCXCIV → 694). From the duchesse de Choiseul to Madame du Deffand. Chanteloup, 21 September 1776.
+## Letter DCXCIV (694). From the duchesse de Choiseul to Madame du Deffand. Chanteloup, 21 September 1776.
 
 I assure you, my dear petite-fille, that you are much in favour in your family; you are the cherished child: first, because we have had two letters from you in eight days, and two very pretty letters; next, because you sent us the Memoir of Madame de Mirabeau, which is, as you say, very heavy and very disgusting, but about which we were very curious because of the facts and the letters of her husband cited in it, which are indeed very strange for style, pride, and even orthography. The ridiculousness of these letters degrades a little the dignity of the Ami des hommes, and the facts contained in the Memoir disgust one a little with such a friend.
 
@@ -282,7 +282,7 @@ I leave to the abbé the care of emptying his quarrels with you. All I can tell 
 
 ---
 
-## Letter 695 (DCXCV → 695). From Madame du Deffand to the duchesse de Choiseul. Sunday, 13 October 1776.
+## Letter DCXCV (695). From Madame du Deffand to the duchesse de Choiseul. Sunday, 13 October 1776.
 
 It is much kindness in you, dear grand'maman, to desire my letters. The life I lead is so tedious that, as a little Madame d'O used to say, *the tedious resulted from tedium*; she meant that it benumbed the soul, and that everything felt it; I experience it, and except the feeling I have for you, everything in me is a premature death.
 
@@ -300,7 +300,7 @@ M. de Clugny is still very ill; one does not absolutely despair of him, but ever
 
 ---
 
-## Letter 696 (DCXCVI → 696). From Madame du Deffand to the duchesse de Choiseul. Wednesday, 23 October 1776, at 6 in the morning.
+## Letter DCXCVI (696). From Madame du Deffand to the duchesse de Choiseul. Wednesday, 23 October 1776, at 6 in the morning.
 
 Your letter is charming, dear grand'maman; a volume would not suffice to express to you all my gratitude and all my tenderness; but wishing my letter to be delivered to you tomorrow, I must abridge.
 
@@ -312,7 +312,7 @@ This note must go, so that you can receive it tomorrow; the hour of the post pre
 
 ---
 
-## Letter 697 (DCXCVII → 697). From Madame du Deffand to the duchesse de Choiseul. Saturday, 26 October 1776.
+## Letter DCXCVII (697). From Madame du Deffand to the duchesse de Choiseul. Saturday, 26 October 1776.
 
 M. Necker and the controller-general were named on Monday the 21st at 9 in the evening, I learned it only on Tuesday after dinner. I wrote to you, dear grand'maman, on Wednesday the 23rd at 6 in the morning; your reproaches are dated the 24th. See whether I could have deserved them, and whether it was possible that you should have learned this news from me that day.
 
@@ -340,7 +340,7 @@ M. de Maurepas has the gout; it had placed itself on a shoulder, it has been mad
 
 ---
 
-## Letter 698 (DCXCVIII → 698). From Madame du Deffand to the duchesse de Choiseul. Tuesday, 29 October 1776.
+## Letter DCXCVIII (698). From Madame du Deffand to the duchesse de Choiseul. Tuesday, 29 October 1776.
 
 So you make fun of your petite-fille, dear grand'maman, and you believe that love is turning her head.
 
@@ -356,7 +356,7 @@ M. de Guignes will give you an account of all that is said. I am less informed t
 
 ---
 
-## Letter 699 (DCXCIX → 699). From Madame du Deffand to the duchesse de Choiseul. Monday, 4 November 1776, at 6 in the morning.
+## Letter DCXCIX (699). From Madame du Deffand to the duchesse de Choiseul. Monday, 4 November 1776, at 6 in the morning.
 
 You are quite right, love or nothingness, there is no middle; I understand, in the manner of Scripture, by nothingness, chaos; and love, by the spirit that moved upon the waters; it disentangled, it arranged, it fixed, it put everything in its place. Come then, dear love of grand'maman, move upon the chaos of your petite-fille, I have real need of it; I am too bored with all the species that surround me and that imagine they live, while they only vegetate. There is a text from which M. du Bucq would draw great advantage; what sophisms, what paradoxes he would retail to us!... For me, I feel that if I wanted to continue and go further, I should muddle myself in galimatias where one would understand nothing more.
 
@@ -372,7 +372,7 @@ You see well that I must leave you to sleep, if I can. I do not speak to you of 
 
 ---
 
-## Letter 700 (DCC → 700). From Madame du Deffand to the duchesse de Choiseul. Sunday, 10 November 1776.
+## Letter DCC (700). From Madame du Deffand to the duchesse de Choiseul. Sunday, 10 November 1776.
 
 M. le vicomte de Noailles has just sent me word that he will leave tomorrow for Chanteloup. I could not let pass an occasion of making you remember me, dear grand'maman, and although I have nothing that can make this letter interesting, I flatter myself you will receive it with pleasure. Here is the time approaching when I shall enjoy you. I fear M. Boutin has brought some change to your plans; reassure me, dear grand'maman. Your return is my dominant thought, and if it were in my power, I should cut from my life every day that I am condemned to pass without seeing you.
 
@@ -398,6 +398,8 @@ Good morning and good evening, dear grand'maman; I am going to try to sleep.
 
 ## Status
 
+**Second pass: 23 Dec 2026, pages 225-257 compared with images (leaves 235-267, plus 268 for the boundary).** Corrections: 1 sense correction (Letter 687, "those ... by whom you are adored", was "whom you adore"), plus the letter headings reformatted to "Letter DCLXXX (680)" style and one cross-reference fixed in the uncertain-readings list (Tuilerie occurs only in Letter 690). All other letters re-read line by line against the images: no omissions, additions, wrong speakers, misnumbered footnotes or wrong dates found; first and last letters (680, 700) complete, no letter missing between 680 and 700. Remaining uncertain readings are those listed below, unchanged.
+
 **Pages read from images.** All printed pages 225-257 (leaves 235-267). The brief gave leaves 233-264, assuming leaf = printed + 8; in the images the offset is +10 (leaf 233 shows printed p. 223, leaf 235 shows p. 225). I followed the printed range 225-256. The first heading on p. 225 is Letter DCLXXX (680), so I began there (Letter 679, headed on p. 224, belongs to the previous helper). No heading falls on p. 256; the last heading in the range is Letter DCC (700) on p. 255, which runs to p. 257, where it ends. Letter DCCI (701) begins on p. 257, so I stopped before it. Leaf 268 (p. 258) was also glanced at only to confirm the boundary.
 
 **Uncertain readings and choices.**
@@ -405,7 +407,7 @@ Good morning and good evening, dear grand'maman; I am going to try to sleep.
 2. Letter 681: "d'où vient ne pas vouloir vous rendre caution du contraire?" is ambiguous; I rendered it as "why do you not want to stand surety to him for the contrary?"
 3. Letter 682: "M. Francis" is not identified in the printed text; left unidentified.
 4. Letter 685: "Petit et Larri" is printed so; the doctors are not identified by the editor.
-5. Letter 690 and 691: "la Tuilerie" is printed in the singular; left as "the Tuilerie" and not expanded.
+5. Letter 690: "la Tuilerie" is printed in the singular; left as "the Tuilerie" and not expanded.
 6. Letter 692: "point bottées" (cherries "not bottées") obscure; left in French. Also "des Folies amoureuses" quotation source is du Deffand's own query, not confirmed.
 7. Letter 691: "Isis" verse and the Iris line are quoted as printed; no attribution beyond "Isis" is given by the editor.
 8. Letter 700: "se panade ou pavane": left as the two French verbs, since she herself is unsure which.
