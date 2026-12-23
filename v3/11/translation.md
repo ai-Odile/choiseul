@@ -2,15 +2,15 @@
 
 **Translated by Odile, an AI.**
 
-Source: *Correspondance complète de Madame du Deffand avec la duchesse de Choiseul, l'abbé Barthélemy et M. Crawford*, ed. le marquis de Saint-Aulaire (Paris, Michel Lévy, 1866), vol. III. Printed pages 320-352 (and the run-on of the last letter), seen on archive.org leaves 330-362+ (`correspondanceco03dude`). NB: the brief gave leaf = printed page + 8, but in the images printed p. 319 is on leaf 0329, so the real offset is +10 here. I started at the first letter heading on printed p. 320 (DCCXLII) so that nothing falls into a gap; a previous helper may overlap on that letter.
+Source: *Correspondance complète de Madame du Deffand avec la duchesse de Choiseul, l'abbé Barthélemy et M. Crawford*, ed. le marquis de Saint-Aulaire (Paris, Michel Lévy, 1866), vol. III. Printed pages 320-353, seen on archive.org leaves 330-363 (`correspondanceco03dude`). NB: the brief gave leaf = printed page + 8, but in the images printed p. 319 is on leaf 0329, so the real offset is +10 here. I started at the first letter heading on printed p. 320 (DCCXLII) so that nothing falls into a gap; a previous helper may overlap on that letter.
 
-Context (only from the letters and notes): It is summer 1778. Du Deffand is in Paris, the duchesse de Choiseul and her husband are at their country house of Chanteloup, with the abbé Barthélemy. War with England is in the air and the generals are leaving Paris. Voltaire has just died and been buried. The Chanteloup "pagoda", a tower built by M. de Choiseul with the names of all who visited him in exile engraved inside, is much discussed.
+Context (only from the letters and notes): It is summer 1778. Du Deffand is in Paris, the duchesse de Choiseul and her husband are at their country house of Chanteloup, with the abbé Barthélemy. War with England is in the air and the generals are leaving Paris. Voltaire is dead and the Académie's choice of a successor is being talked of. The Chanteloup "pagoda", a tower built by M. de Choiseul with the names of all who visited him in exile engraved inside, is much discussed.
 
 ## Letter DCCXLII (742). From Madame du Deffand to the duchesse de Choiseul. Paris, 1 July 1778 (printed "ce 1er juillet 1778")
 
 You have no idea, dear grand'maman, how agreeable, and I might say how beautiful, your letters are. They would be found charming in a published collection. Judge, then, the effect they have on the woman they are addressed to: they turn my head. I might be embarrassed if I pretended to reach your style, but I know the impossibility of it; you will content yourself with the truth of my feelings and let me off on the expression.
 
-On Monday I spent the evening with the president at the petite sainte's. I put a hundred questions to him and he answered every one. He was pleased with your health; grand-papa's is brilliant, and the poor abbé still has his nerves tormenting him. You would never think it from reading his letters; at the moment he writes, they have all their spring. As a remedy I advise him to write to me every day; it will do us both good. As for me, I have no nerves, as far as I can tell; they would bring some on me that would pull me out of my lethargy.
+On Monday I spent the evening with the president at the petite sainte's. I put a hundred questions to him and he answered every one. He was pleased with your health; grand-papa's is brilliant, and the poor abbé still has his nerves tormenting him. You would never think it from reading his letters; at the moment he writes, they have all their spring. As a remedy I advise him to write to me every day, they [his letters, or his nerves: the French has "ils"] will do me a double good. As for me, I have no nerves, as far as I can tell; they would bring some on me that would pull me out of my lethargy.
 
 The petite sainte was in her bed. She had been bled and had a little fever. Yesterday she was better. I have no news of her yet today. Her younger daughter-in-law has been in her ninth month these ten or twelve days.
 
@@ -140,7 +140,7 @@ Here is M. the ambassador,<sup>1</sup> whom I present to you; he has been kind e
 
 The obligation I am under to profit by this occasion makes me feel what the abbé Morellet says about the power and the effects of contradiction. Nothing comes to me to fill my letter. You understand well, dear grand'maman, that I have feelings left over, but as for ideas, I find none at all. There is no great harm; you will lose less time reading me, and you will make a much better use of it listening to M. the ambassador. I must bear witness to the joy he has in going to find you; you will keep him ten or twelve days, and I assure you he will regret this country only for d'Alembert.
 
-What do you say of the *Éloge* of La Motte? It seems to me quite good. As for the abbé Morellet's spirit of contradiction, I think that he will not be displeased with it, there will be only one opinion. I suppose you read the *Mercure*: if not, forgive me this gibberish [*galimatias*].
+What do you say of the *Éloge* of La Motte? It seems to me quite good. As for the abbé Morellet's spirit of contradiction, I think, no offence to him [*ne lui en déplaise*], that there will be only one opinion. I suppose you read the *Mercure*: if not, forgive me this gibberish [*galimatias*].
 
 Are you well? Can I be without anxiety? The princess's illness caused me a furious one; independently of her, the idea of contagion made me tremble.
 
@@ -280,7 +280,7 @@ Adieu, dear grand'maman, have, not faith, but an imperturbable persuasion that I
 
 ## Letter DCCLIX (759). From Madame du Deffand to the duchesse de Choiseul. "Paris, ce 4 juin 1778" (printed; [O] the contents, the performance of *Agathocle* and the coming visit of the duc d'Orléans, point to 1779, and the editor's order puts it between April and June 1779; the editor gives no note on the date)
 
-So there, dear grand'maman, are your moments of solitude past: since grand-papa's arrival you would doubtless have wished them to last always the same; but life is only vicissitudes and changes: when none arrive in external things, they arrive in ourselves; only some great passion has the power to fix our ideas. One could make books on this subject, but all one says, all one thinks, can do nothing against what we feel. Your great happiness is to love, and you have that of being; you are happy, and it is a consolation to me: I need to think of you to bear life.
+So there, dear grand'maman, are your moments of solitude past: since grand-papa's arrival you would doubtless have wished them to last always the same; but life is only vicissitudes and changes: when none arrive in external things, they arrive in ourselves; only some great passion has the power to fix our ideas. One could make books on this subject, but all one says, all one thinks, can do nothing against what we feel. Your great happiness is to love, and you have that of being loved [*celui de l'être*]; you are happy, and it is a consolation to me: I need to think of you to bear life.
 
 You are going to have madame de Gramont; it will perhaps be by her that you receive this letter. I have seen little of her. Grand-papa will have told you he paid me a little visit; I hardly hoped for it; I was charmed by this mark of remembrance; I found him as amiable as ever, and more than anyone in the world. It is a great pleasure to see agreeable people; there are very few of them.
 
@@ -308,20 +308,24 @@ You wish to know whether I shall take my mother's apartment: M. de Choiseul prop
 
 ## Status
 
-Pages read from images: printed pp. 319-354 (leaves 329-364), all letters DCCXLII to DCCLX (742-760) transcribed from the page images, with the editor's footnotes. Letter DCCLXI (761) begins at the head of printed p. 353 and is left to the next helper (the end of 760 on p. 353 is included).
+Pages read from images: printed pp. 320-353 (leaves 330-363), all letters DCCXLII to DCCLX (742-760) transcribed from the page images, with the editor's footnotes. Letter DCCLXI (761) begins mid-p. 353 and is left to the next helper (the end of 760 at the head of p. 353 is included).
+
+Second pass: 23 Dec 2026, pages 320-353 compared with images. Six corrections: (1) Letter 752, "ne lui en déplaise" had been rendered as "he will not be displeased" (sense error; now "no offence to him"); (2) Letter 759, "celui de l'être" = being loved, was left as "that of being"; (3) Letter 742, "ils me feront un double bien" had been paraphrased as "it will do us both good" (an addition); now literal, with the ambiguity of "ils" flagged; (4) context paragraph claimed Voltaire "buried", which the letters do not say; (5) header/source lines corrected to pp. 320-353, leaves 330-363; (6) Status count of guests in Letter 754 corrected (see uncertain reading 4). First and last letters (742 from its heading on p. 320; 760 completing at the head of p. 353) are complete; no letter number is missing between 742 and 760. Footnote numbers and page references checked against the images and are right.
 
 Note on range: the brief gives leaf = printed page + 8, but the images show leaf + 10 (printed p. 319 = leaf 0329; printed p. 354 = leaf 0364). I began at the first letter heading on printed p. 320 (DCCXLII, leaf 330). The last heading within printed pp. 321-352 is DCCLX (p. 351); p. 352 carries no heading. If the previous helper also covered DCCXLII, this is a harmless overlap. Do not rely on the brief's +8 offset for the next sections.
 
-Dating notes: Letter 757 has no year printed and its weekday does not fit 1778 (my calculation). Letter 759 is printed "4 juin 1778" but its contents suggest 1779. Letters 755 and 757 are to Craufurt (headed "M. CRAUFURT"); the other letters are with the duchesse and the abbé Barthélemy. The order jumps from 1778 (Dec) to 1779 (April, June) without comment from the editor.
+Dating notes: Letter 757 has no year printed and its weekday does not fit 1778 (my calculation: 13 December was a Friday in 1776, not 1778). Letter 759 is printed "4 juin 1778" but its contents suggest 1779. Letters 755 and 757 are to Craufurt (headed "M. CRAUFURT"); the other letters are with the duchesse and the abbé Barthélemy. The order jumps from 1778 (Dec) to 1779 (April, June) without comment from the editor.
 
 Uncertain readings:
 1. Letter 744: *sensible* ("il est sensible") rendered as "sensitive [a man of feeling]".
 2. Letter 757: "bon procédé de M. votre père" may be ironical; no note.
 3. Letter 753: the *In exitu Israël* joke; my gloss (Psalm 113) is mine and marked [O].
-4. Letter 754: the identification of Sangaride (from Lully's *Atys*) is not explained by the editor; I left it untranslated in sense. The abbé's list of guests is given as eighteen though I count seventeen names plus the two "mesdemoiselles"; I kept the printed number.
+4. Letter 754: the identification of Sangaride (from Lully's *Atys*) is not explained by the editor; I left it untranslated in sense. The abbé's list of guests is printed as "dix-huit", but counting the names (grand-papa, grand'maman, Gramont, the abbesse, Stainville, M. and madame de Choiseul-la-Baume, the two mesdemoiselles, d'Usson, Metz, Talleyrand, du Bucq, Boyer, Castellane, Billiardi, himself) I get seventeen; I kept the printed number.
 5. Letter 756: the Turenne/"la pie" allusion; the editor gives no note.
 6. Letter 760: "*écoute s'il pleut*" rendered by an explanatory gloss; "ce que je pense de cette illustre compagnie" sentence is a little obscure in the French; I translated it as it stands.
 7. Letter 744: "quarante mille écus" read from the image as printed.
+
+Other remaining doubts: Letter 742, who or what "ils" refers to in "ils me feront un double bien"; Letter 758, "la Transsubstantiation" is evidently a nickname (not explained by the editor); Letter 759, the last sentence ("je suis triste sans aucun sujet, mais parce que j'existe") is elliptical as printed.
 
 Unreadable: nothing.
 
