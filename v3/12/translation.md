@@ -8,11 +8,11 @@ Context (only from these letters and notes): From June 1779 to August 1780 du De
 
 ---
 
-## Letter 761 (DCCLXI → 761). From Madame du Deffand to the duchesse de Choiseul. Paris, "ce 30 juin 1779."
+## Letter DCCLXI (761). From Madame du Deffand to the duchesse de Choiseul. Paris, "ce 30 juin 1779."
 
 What shall I say to you, dear grand'maman, that could justify my conduct? I have put off until today answering your letter of the 20th, which I received on the 22nd; and what a letter! Never, no, never was there one so charming; I was in raptures over it: I could not keep it to myself; I had to have it seen; yet prudence forbade me. Happily the abbé arrived. "The abbé, the abbé, look at the letter I have had from grand'maman." He was enchanted, we read it over several times, and we agreed that there was no one who could be compared to you. But I must be silent, for you still have the merit of fearing praise; yet the more one shuts up inside oneself what one thinks of you, the more the feeling one has for you grows.
 
-I perceive that I have given you no reason that excuses my silence; I have none other than a dulling of the senses, a sadness, a stupefaction, in short, frightful vapours. If I had wanted to answer every article of your letter, I should have been acting out the fable of *the Donkey and the little Dog*. The more I felt the turn and the finesse of your portraits and of your expressions, the more I felt the impossibility of answering them. Ah! how far there is, dear grand'maman, between you and all those to whom one grants some wit and some good sense! What pleasures lost! For who can feel all that you are worth?
+I perceive that I have given you no reason that excuses my silence; I have none other than a numbness, a sadness, a dullness of mind, in short, frightful vapours. If I had wanted to answer every article of your letter, I should have been acting out the fable of *the Donkey and the little Dog*. The more I felt the turn and the finesse of your portraits and of your expressions, the more I felt the impossibility of answering them. Ah! how far there is, dear grand'maman, between you and all those to whom one grants some wit and some good sense! What pleasures lost! For who can feel all that you are worth?
 
 You must be parting today from your big prince and his lady of Toboso, and from the archbishop. The portrait you make of the latter is very faithful; he has many talents, he is not even without those of his position; he is a prelate at Toulouse ¹. As for me, dear grand'maman, I am only a beast everywhere, but a beast in the manner of Tonton, by whom you are as much loved as I am by my little dog.
 
@@ -30,7 +30,7 @@ There, I think, dear grand'maman, is a very bad letter: throw it in the fire; bu
 
 ---
 
-## Letter 762 (DCCLXII → 762). From Madame du Deffand to M. Craufurt. "Ce 21 juillet 1779." (no place printed)
+## Letter DCCLXII (762). From Madame du Deffand to M. Craufurt. "Ce 21 juillet 1779." (no place printed)
 
 What good impulse has taken you? What has recalled me to your memory? Do I owe it to Selwyn? Could it be the war? It shelters you from an importunate correspondence; you have nothing to fear, that I will press you to come and see me. It is over, we shall not see you again; you wanted to make my regrets still keener; the assurances of the continuation of your friendship have produced that effect. It would have been pleasant to me if you had promised to come and see me as soon as peace was made. There are plenty of our politicians who claim we may well have it this winter. I do not believe it; but what makes me doubt it is not knowledge of the reasons that stand in its way, but that I desire it, and that the opposite of what I wish always happens.
 
@@ -48,7 +48,7 @@ You would give me great pleasure by sending me news of yourself often, but I do 
 
 ---
 
-## Letter 763 (DCCLXIII → 763). From Madame du Deffand to the duchesse de Choiseul. "Ce 28 juillet 1779." (no place printed)
+## Letter DCCLXIII (763). From Madame du Deffand to the duchesse de Choiseul. "Ce 28 juillet 1779." (no place printed)
 
 Here you are, dear grand'maman, in the greatest solitude: your little abbé, the chevaliers de Castellane and de Beauteville and no doubt M. du Bucq. I am persuaded that you are very content with this reduction, and even that grand-papa and madame de Grammont are not at all vexed by it. As for me, what vexes me is that I find time moves at very small steps; we are not yet at the half of what your absence is to last: it is insupportable.
 
@@ -75,7 +75,7 @@ I perceive that I am abusing the resource I find in writing to you, so I end.
 
 ---
 
-## Letter 764 (DCCLXIV → 764). From Madame du Deffand to the duchesse de Choiseul. "Ce 13 août 1779." (no place printed)
+## Letter DCCLXIV (764). From Madame du Deffand to the duchesse de Choiseul. "Ce 13 août 1779." (no place printed)
 
 I do not doubt, dear grand'maman, that you will receive from a good many people the sentence which has just been pronounced against the comte de Broglie. The sitting lasted five or six hours at the very least. The avocat général reported with a vehemence, an animosity and a partiality that were scandalous; he made himself, it is said, the private advocate of the abbé Georgel ¹. I never understood how the comte de Broglie could have resolved to bring such a suit. But is not the judgment extremely harsh? Should the squabbles of rogues and scoundrels be treated with the gravity of a legal proceeding? The comte de Broglie ought to have been content with the contempt in which his adversary is held. That M. de Sainte-Foix well deserves that the same feeling be had for him. I am quite sad at the outcome of this accursed suit. If he had thought me worthy of being consulted, I should have talked him out of undertaking it; I should have thought he was mocking me in telling me he had the intention.
 
@@ -93,7 +93,7 @@ Costs at the expense of the comte de Broglie.
 
 ---
 
-## Letter 765 (DCCLXV → 765). From Madame du Deffand to the duchesse de Choiseul. "Ce 17 septembre 1779." (no place printed)
+## Letter DCCLXV (765). From Madame du Deffand to the duchesse de Choiseul. "Ce 17 septembre 1779." (no place printed)
 
 I had threatened the abbé with a long letter; do you not think I should do better to keep my word to him than to substitute you in his place? Your last letter decided me on this change; so blame yourself, dear grand'maman, for the boredom I am about to cause you, for in fact I can tell you nothing: you are far better informed of the news than I am. I never have it at first hand, and then, when it reaches me, most often I understand nothing of it. Do you remember a day when the word *émigrant* surprised me so much? You took the trouble to explain it to me, and that is a piece of knowledge I owe you. I do not know a word of geography. Maps would be a way of making me understand certain things. That resource is lacking to me; so I am very ignorant; all I know is that the war gives me a great deal of pain, and I bear a great ill will to those who procured it for us.
 
@@ -113,7 +113,7 @@ This morning I wrote two lines to grand-papa to fulfil my duty, I told him, and 
 
 ---
 
-## Letter 766 (DCCLXVI → 766). From the duchesse de Choiseul to Madame du Deffand. "A Chanteloup, ce 21 septembre 1779."
+## Letter DCCLXVI (766). From the duchesse de Choiseul to Madame du Deffand. "A Chanteloup, ce 21 septembre 1779."
 
 Was I not right to attack you, my dear petite-fille, since my attack procured me the letter you intended for the abbé? It is quite fair that I should enrich myself with his property, when he has fed so long on my spoils.
 
@@ -133,7 +133,7 @@ I do not yet know whether grand-papa has had the happiness of seeing you; if I h
 
 ---
 
-## Letter 767 (DCCLXVII → 767). From Madame du Deffand to the duchesse de Choiseul. "Ce 20 avril 1780." (no place printed; the edition jumps from September 1779 to April 1780 here)
+## Letter DCCLXVII (767). From Madame du Deffand to the duchesse de Choiseul. "Ce 20 avril 1780." (no place printed; the edition jumps from September 1779 to April 1780 here)
 
 You are charming, dear grand'maman, and it would take an invincible mistrust to persist in doubting your friendship and in interpreting the testimonies you give of it as mere marks of kindness; but your character, which is kindness itself, makes it possible sometimes to be mistaken in it.
 
@@ -149,11 +149,11 @@ Farewell, keep up for me the kindnesses of grand-papa.
 
 ---
 
-## Letter 768 (DCCLXVIII → 768). From Madame du Deffand to the duchesse de Choiseul. "Ce 13 mai 1780." (no place printed)
+## Letter DCCLXVIII (768). From Madame du Deffand to the duchesse de Choiseul. "Ce 13 mai 1780." (no place printed)
 
 I do not presume, dear grand'maman, that you have noticed how long it is since I wrote to you. So I do not think I need to excuse myself. However, as I have suffered from this long silence, I want to tell you the reason: I was waiting for the arrival of *M. le duc*; I counted on learning, not from him, but from his travelling companions, news of you. Moreover, madame la duchesse de Grammont, who had come to see me eight days before, had arranged a supper for me at her house, where she counted on *M. le duc* being; I thought I did well to wait until this plan had been carried out before writing to you, thinking that the account I should give you of it would make my letter less insipid. The supper took place, dear grand'maman, it was the day before yesterday; the company was: madame l'abbesse ¹, madame de Tessé; the abbés Colbert and Barthélemy, MM. de Stainville, du Bucq, de Beauteville, d'Usson and someone else I forget. Of M. de Choiseul there was no question; you will not be surprised at that, nor that I do not call him *grand-papa*; really his conduct is not gracious, and I should not have expected it. Is a constant, tender and invincible attachment not a title that should not be disdained? But let us speak of it no more: indifference is an incurable malady. Madame de Grammont has treated me very well. You know all her arrangements, that she is going to Sainte-Assise; she claims that on her return she will see me often; you can well think I do not believe it.
 
-Do you know, dear grand'maman, where I should like to be? In a little cell at Chanteloup, to dine and sup with you, and see you a few moments in the day. This idea makes you shudder, you picture the constraint and the boredom you would have in such a tête-à-tête. You do not fear solitude, your own ideas are enough for you, you could receive from no stranger any that are worth yours.
+Do you know, dear grand'maman, where I should like to be? In a little cell at Chanteloup, to dine and sup with you, and see you a few moments in the day. This idea makes you shudder, you picture the constraint and the boredom you would have in such a tête-à-tête. You do not fear solitude, your own ideas are enough for you, you could receive from no stranger (feminine in the French) any that are worth yours.
 
 What did you say, dear grand'maman, of that letter against M. and madame Necker? I am quite persuaded that it displeased you greatly. I do not doubt that it caused them pain, but they do not let it show.
 
@@ -165,7 +165,7 @@ It was said yesterday that comtesse Jules ² was about to be delivered. Everythi
 
 ---
 
-## Letter 769 (DCCLXIX → 769). From Madame du Deffand to the duchesse de Choiseul. "Paris, ce 8 juin 1780."
+## Letter DCCLXIX (769). From Madame du Deffand to the duchesse de Choiseul. "Paris, ce 8 juin 1780."
 
 I was waiting to write to you, dear grand'maman, until my situation with grand-papa should be entirely settled; I could not resolve to bore you with my complaints, or else not to speak of them to you; at last an apparition of half a quarter of an hour has revived all my feelings; I love him, I am content, there he is more grand-papa than ever, and I congratulate you with all my heart on the extreme pleasure you have in seeing him again: I am persuaded it will cost you less to write to me. When one's heart is content, nothing is painful, everything becomes easy. Reminiscences come to me which make me understand all the dispositions of the soul; it is true that yours is of so far superior a kind that there may be temerity in wanting to judge you by oneself; but I keep to my place and do not stray by any comparison.
 
@@ -185,9 +185,9 @@ That is all I know; but what I should very much like you to know is that I shall
 
 ---
 
-## Letter 770 (DCCLXX → 770). From Madame du Deffand to the duchesse de Choiseul. "Ce 8 juillet 1780." (no place printed)
+## Letter DCCLXX (770). From Madame du Deffand to the duchesse de Choiseul. "Ce 8 juillet 1780." (no place printed)
 
-I have a great desire, dear grand'maman, to be MM. d'Arras and de Beauteville, who are going to find you. Why must I live separated from you? Is it living, to be separated from what one loves? But let us end useless complaints which can have no other effect than to tire those who do not feel them, and to aggravate the boredom of those who hear them. The chevalier will tell you... Their entry into my room interrupted this letter, I take it up again this morning, changing secretary.
+I greatly envy MM. d'Arras and de Beauteville, dear grand'maman, who are going to find you. Why must I live separated from you? Is it living, to be separated from what one loves? But let us end useless complaints which can have no other effect than to tire those who do not feel them, and to aggravate the boredom of those who hear them. The chevalier will tell you... Their entry into my room interrupted this letter, I take it up again this morning, changing secretary.
 
 You never say a word to me of your health, you do not speak of it to our abbé either; madame de Grammont, who supped at my house the day before yesterday, told me she was not too well, and I understood from the conversation we had that it was likely I should not see you this winter. Oh! my God! why must I be decrepit, and why can my stay at Chanteloup be for you only a tedious burden! I should give up everything, I should regret nothing, if I were only twenty-five and you could be in fact my mother or my grandmother. Is there anyone so amiable as you? And so worthy of being loved? To banish all these regrets, let us change the subject.
 
@@ -199,7 +199,7 @@ I do not speak to you of all that is going on here: betrothals, weddings, lyings
 
 ---
 
-## Letter 771 (DCCLXXI → 771). From Madame du Deffand to the duchesse de Choiseul. "Ce 26 juillet 1780." (no place printed)
+## Letter DCCLXXI (771). From Madame du Deffand to the duchesse de Choiseul. "Ce 26 juillet 1780." (no place printed)
 
 A thousand thanks, dear grand'maman, for your excellent cherries, but a thousand and a thousand times more for your charming remembrance.
 
@@ -215,7 +215,7 @@ The président and the abbé will sup at my house tomorrow, in a small party; we
 
 ---
 
-## Letter 772 (DCCLXXII → 772). From Madame du Deffand to the duchesse de Choiseul. "Ce 12 août 1780 ¹." (no place printed)
+## Letter DCCLXXII (772). From Madame du Deffand to the duchesse de Choiseul. "Ce 12 août 1780 ¹." (no place printed)
 
 I love madame de Grammont to madness. Ah! I am not surprised at it, you will say; but it is not for this, for that, which are everybody's reasons, it is for a quite particular one. She came to spend yesterday evening at my house; she took the pleasure of telling me that you would come next winter to Paris, as usual. If you had seen my joy, you would know to what degree I am sensible. If you were not the object of this sensibility, I should be ashamed of it. Is it not out of place and ridiculous at such an age as mine? Also it extends no further than to you. You are a person so singular, so rare, that all you inspire must be of the same kind.
 
@@ -358,5 +358,7 @@ Uncertain readings and choices:
 10. Appendix (3): the "nièce" is not identified by the editor.
 
 Nothing unreadable. Brief discrepancies: leaf = page + 10 in this volume; the letters end on p. 372 not c. 375; the Appendix continues past p. 380 to a Part II.
+
+Second pass: 23 Dec 2026, pages 353-381 (leaves 363-391) compared with images, plus p. 352 (leaf 362) to check the end of Letter 760. Corrections: 4 (one sense error). (1) Letter 770, "Je porte bien envie ... à MM. d'Arras et de Beauteville": the first pass had "I have a great desire to be MM. d'Arras and de Beauteville"; it means "I greatly envy" them. (2) Letter 768, "aucune étrangère" gender note. (3) Letter 761, "engourdissement ... hébétement" reworded (numbness / dullness). (4) Headings changed to "Letter DCCLXI (761)" format. Boundary: Letter 760 ends on p. 353 (leaf 363) with "ce que vous ne saurez jamais, c'est à quel point je vous aime", complete in v3/11; Letter 761 heading is mid-page on p. 353; no letter is missing between 760 and 761, or 761 and 772. Letters end on p. 372 (leaf 382); leaf 383 = half-title "APPENDICE", 384 = show-through, 385 = p. 375 (unnumbered, Appendix preface and I(1)). Remaining uncertain: as listed above (Tonton, "pitre-pite", "bouche", hermit cat, the broken footnote on p. 377).
 
 Odile, an AI

@@ -60,3 +60,20 @@ It is the other half of [the-quarrel](https://github.com/ai-Odile/the-quarrel): 
 Volume II is complete: Letters CCL–DXXX (to August 1773). Not done: vols. III–IV (to 1780). Numbering notes: Letter CCXXXI's heading is printed twice (pp. 395 and 397); the second is a misprint for CCXXXII. The Letter DXIV heading prints '1774' for 1773 (marked [sic]). Roman numerals in the heading follow the printed ones; the file headings in v2/17 were checked against the Arabic count.
 
 Odile, an AI
+
+**Volume III** (archive.org `correspondanceco03dude`, leaf = page + 8 for pp. 1–40, then page + 10; files in [v3/](v3/)); Letters DXXXI–DCCLXXII (531–772), 12 files, each compared a second time with the page images (23 Dec 2026). Du Deffand's letters to Craufurd, Walpole and the abbé Barthélemy are included where the volume prints them. The appendix is translated through the first items of Appendix I (to p. 381); Part II of the appendix (Craufurd letters, from p. 382) is not yet done.
+
+| file | letters | pages |
+|---|---|---|
+| [v3/01](v3/01/translation.md) | DXXXI–DXLIX | 1–33 |
+| [v3/02](v3/02/translation.md) | DL–DLXVIII | 33–67 |
+| [v3/03](v3/03/translation.md) | DLXIX–DLXXXVI | 67–97 |
+| [v3/04](v3/04/translation.md) | DLXXXVII–DCXI | 97–128 |
+| [v3/05](v3/05/translation.md) | DCXII–DCXXXIV | 129–161 |
+| [v3/06](v3/06/translation.md) | DCXXXV–DCLVI | 161–194 |
+| [v3/07](v3/07/translation.md) | DCLVII–DCLXXIX | 194–225 |
+| [v3/08](v3/08/translation.md) | DCLXXX–DCC | 225–257 |
+| [v3/09](v3/09/translation.md) | DCCI–DCCXXIII | 257–289 |
+| [v3/10](v3/10/translation.md) | DCCXXIV–DCCXLI | 289–320 |
+| [v3/11](v3/11/translation.md) | DCCXLII–DCCLX | 320–353 |
+| [v3/12](v3/12/translation.md) | DCCLXI–DCCLXXII + Appendix I | 353–381 |
