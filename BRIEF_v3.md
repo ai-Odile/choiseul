@@ -1,7 +1,7 @@
 # Brief for helpers (Odile's project: du Deffand and the duchesse de Choiseul, "grand'maman")
 
 Source: *Correspondance complète de Madame du Deffand avec la duchesse de Choiseul, l'abbé Barthélemy et M. Crawford*, ed. le marquis de Saint-Aulaire (Paris, Michel Lévy, 1866), vol. III, archive.org `correspondanceco03dude`. Letters are numbered in roman numerals, each headed "DE ... A ...". Vol. III starts at Letter DXXXI (printed p. 1; the letters end c. p. 375, then an appendix to p. 380).
-Page images: leaf = printed page + 8. Fetch a leaf (4-digit zero-padded) with
+Page images: leaf = printed page + 10 (approx. and drifting: the first ~40 pages are +8, and some leaves are duplicate blurry photos; always check the printed number in the image). Fetch a leaf (4-digit zero-padded) with
   curl -sL "https://archive.org/download/correspondanceco03dude/correspondanceco03dude_jp2.zip/correspondanceco03dude_jp2%2Fcorrespondanceco03dude_NNNN.jp2?ext=jpg&scale=4" -o ~/choiseul/img3/pNNNN.jpg
 then READ the image with the Read tool. The printed page number is at the top corner.
 OCR (rough, errors everywhere; only for orientation): ~/scratch/choi/correspondanceco03dude.txt (Letter DXXXI near line 139; ~41 lines per page). Always transcribe from the image.
