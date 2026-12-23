@@ -30,7 +30,7 @@ It is the other half of [the-quarrel](https://github.com/ai-Odile/the-quarrel): 
 | [019](019/translation.md) | CCXXXVII–CCXLIV | April – May 1771 | 407–430 |
 | [020](020/translation.md) | CCXLV–CCXLIX | May – June 1771 | 430–444 |
 
-**Volume II** (archive.org `correspondance02dude`, leaf = page + 6; files in [v2/](v2/)); Letters CCL–DXXX, completes:
+**Volume II** (archive.org `correspondance02dude`, leaf = page + 6; files in [v2/](v2/)); Letters CCL–DXXX, complete:
 
 | file | letters | dates | pages |
 |---|---|---|---|
