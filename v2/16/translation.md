@@ -97,8 +97,6 @@ I thank you for what you sent me; I did not know Voltaire's verses to Pigal, and
 *A just king suffices for the opulent at peace,*
 *But the poor man needs a tender and feeling king.*
 
-[Apparent gap in the printed text: p. 350 ends with these lines and p. 351 opens mid-sentence with "et voilà tout" ("and that is all"). See Status.]
-
 and that is all. *Les Lois de Minos* has only one small fault, that the play has no common sense. There is also a letter from a pretended lawyer on the subject of the prize proposed by the University; it was clever to turn its text round, but don't you find that better use could have been made of it?
 
 We have had your baron here for some days; be not anxious about it, he has been welcomed by everyone as one could not be more; he is too amiable to be able to come at a wrong moment. I have no need to protect him, but I take great care of him. He is well; he believes the air does him good, and I try to persuade him of it to keep him longer. I told him your tender solicitudes.
@@ -152,7 +150,7 @@ I supped yesterday at Madame de La Vallière's with the bishop of Metz; you are 
 
 The prince tells me that nothing equals the gaiety of Chanteloup and that he doubts all our balls are its equivalent; he is quite right, they are the torment of mothers who take their children there, and as for the one who had neither father nor mother, I don't know exactly the details [3]. I saw yesterday only M. de Carraccioli, who had heard the account of it given to the prince des Deux-Ponts; he jabbered to me what he had retained of it; I shall mumble to the prince what he told me and what I may still learn today.
 
-Is it you, dear grand'maman, who sent me the cheese? Was this one meant for me? These cheeses are subject to mistakes. The one you announced to me in the letter M. d'Ennery brought was eaten by the petite sainte; so here is the first that has reached me; I would like to eat it at home, but as I sup there only the day after tomorrow, I fear being forced to carry it elsewhere. I shall give a supper on Wednesday to two of the greatest minds of France and England, M. du Bucq [1] and Mr Burke. They have attributed the *Letters of Junius* to this Englishman; he speaks our language very ill and it is a pity, one feels he would be infinitely agreeable if he had more facility in making himself understood. He understands us very well; he goes every day to the Palais to listen to our lawyers; I don't know whether he says what he thinks, but he claims to be pleased with it.
+Is it you, dear grand'maman, who sent me the cheese? Was this one meant for me? These cheeses are subject to mistakes. The one you announced to me in the letter M. d'Ennery brought was eaten by the petite sainte; so here is the first that has reached me; I would like to eat it at home, but as I sup there only the day after tomorrow, I fear being forced to carry it elsewhere. I shall give a supper on Wednesday to two of the greatest minds of France and England, M. du Bucq [4] and Mr Burke. They have attributed the *Letters of Junius* to this Englishman; he speaks our language very ill and it is a pity, one feels he would be infinitely agreeable if he had more facility in making himself understood. He understands us very well; he goes every day to the Palais to listen to our lawyers; I don't know whether he says what he thinks, but he claims to be pleased with it.
 
 Do you know that M. de Morangiés has been arrested as guilty of suborning witnesses? I don't know how he will get out of this new incident; but as for the substance of the case, the judgment can only be that of the monkey towards the wolf and the fox. It is the third fable of the second book of La Fontaine.
 
@@ -173,7 +171,7 @@ I have not today, dear grand'maman, the full freedom of my feeble mind, I am not
 Tell the abbé, I beg, that his letter is divine, that he is the Raphael of Chanteloup. Let him fear no indiscretion.
 
 *Notes, p. 356 (editor).* [1] "Brienne." [2] "M. de Boisgelin." [3] "Ball at the duc d'Aiguillon's for the favourite."
-*Notes, p. 357 (editor).* [1] "M. du Bucq had been first clerk of the navy. Piquant observations and sallies of his were quoted. He said that a perfect man is one who resembles everybody and whom nobody resembles. After attending a reading by the abbé Delille: 'You have reconciled me,' he told him, 'with poetry, and set me at odds with poets.'"
+*Notes, p. 357 (editor).* [4] "M. du Bucq had been first clerk of the navy. Piquant observations and sallies of his were quoted. He said that a perfect man is one who resembles everybody and whom nobody resembles. After attending a reading by the abbé Delille: 'You have reconciled me,' he told him, 'with poetry, and set me at odds with poets.'"
 
 ---
 
@@ -207,7 +205,7 @@ M. de Montesquiou and M. de l'Isle leave tomorrow morning, and in the evening me
 
 Well! my dear granddaughter, have you quite come back from your injustices to the abbé and me? How can you believe we could forget you? I shall not scold you, however, though you well deserve it, because I don't much hate injustice; it seems to me it belongs to feeling, and if you reform injustice, at least keep us feeling. I don't want you to attribute to the abbé the merit of all the attentions one can have for you. I have reserved for myself today the pleasure of sending you the couplets made here by M. de Montesquiou. The song *Elles sont trois* is about mesdames de Poix, d'Ossun and de Fleury. M. de l'Isle has also made a very gay one on Madame de Poix's dog; I do not send it because he is there to show it to you; ask him for it, it will amuse you.
 
-I am very glad you were pleased with my bishop of Metz; as for me, I am enchanted with your archbishop of Toulouse; I surprised in him a movement of feeling which has quite won my heart, it was all his mind lacked. When you see him again, tell him how much I love and honour him. M. de Brienne seems to me the most gallant man in the world; I know so many fine and good things of him that it is impossible not to love him. I am not at all pleased, my dear granddaughter, with your letter to the baron. First, why want to take him from us so soon? if he is not bored here I should have been very glad to keep him longer; I assure you he is not made to be de trop anywhere, you know how I love him and I answer to you that he pleases everyone here very much. But what displeased me most in this letter is that you have the air of renouncing coming this year. Good God! what evil genius blows this bad thought into you? Have you not been well at Chanteloup? What must be done so that you are better there? say it, I shall never buy you at too high a price. The abbé will go to Paris in March, I fully count that in spite of all your resolutions he will bring you back; let yourself be carried off, my dear granddaughter, they say there is nothing so pretty. Adieu, though I am very displeased with you, I love you no less tenderly.
+I am very glad you were pleased with my bishop of Metz; as for me, I am enchanted with your archbishop of Toulouse; I surprised in him a movement of feeling which has quite won my heart, it was all his mind lacked. When you see him again, tell him how much I love and honour him. M. de Brienne seems to me the most honourable man in the world (*galant homme*); I know so many fine and good things of him that it is impossible not to love him. I am not at all pleased, my dear granddaughter, with your letter to the baron. First, why want to take him from us so soon? if he is not bored here I should have been very glad to keep him longer; I assure you he is not made to be de trop anywhere, you know how I love him and I answer to you that he pleases everyone here very much. But what displeased me most in this letter is that you have the air of renouncing coming this year. Good God! what evil genius blows this bad thought into you? Have you not been well at Chanteloup? What must be done so that you are better there? say it, I shall never buy you at too high a price. The abbé will go to Paris in March, I fully count that in spite of all your resolutions he will bring you back; let yourself be carried off, my dear granddaughter, they say there is nothing so pretty. Adieu, though I am very displeased with you, I love you no less tenderly.
 
 ---
 
@@ -277,7 +275,7 @@ It seems to me I am writing to you from the top of a steeple, for I find nothing
 
 I am anxious about M. le président de Cotte [3]; I have written to him and have had no news of him. Do you see him sometimes? I shall write to him again at the first day, and that is why I finish. This is not very consequent, *mais vela qu'est comme vela qu'est* [4]!
 
-*Notes, p. 365 (editor).* [1] "Raymond de Boisgelin, first bishop of Lavaur, then archbishop of Aix in 1772; archbishop of Tours at the time of the Concordat, and soon after cardinal. Born in 1732, died in 1804. Conciliatory character, brilliant and cultivated mind; he replaced the abbé de Voisenon at the Académie française." [2] "These two prelates, who both attained the cardinalate, followed two quite different lines at the time of the Revolution, and it is far from certain that the comparison was to the advantage of the second."
+*Notes, p. 365 (editor).* [1] "Raymond de Boisgelin, first bishop of Lavaur, then archbishop of Aix in 1772; archbishop of Tours at the time of the Concordat, and soon after cardinal. Born in 1732, died in 1804. Conciliatory character, brilliant and cultivated mind; he replaced the abbé de Voisenon at the Académie française." [2] "These two prelates, who both attained the cardinalate, followed two quite different lines at the time of the Revolution, and it is far from being the case that the comparison was to the advantage of the second."
 *Notes, p. 366 (editor).* [3] "De Cotte, président of the Cour des monnaies. He was very rich, much sought after in society and generally esteemed. He had travelled in Italy with the abbé Barthélemy." [4] "Provençal saying already cited."
 
 
@@ -285,17 +283,22 @@ I am anxious about M. le président de Cotte [3]; I have written to him and have
 
 ## Status
 
-Pages read from images: printed pp. 343-366 (leaves 349-372; leaves 349-371 fetched in range, 372 for the end of CCCCLV), all by eye from the page images; the range ends with Letter CCCCLV (heading on p. 364), which ran onto p. 366 (leaf 372). Letter CCCCLVI, whose heading falls on p. 366, is outside my range and is left to the next helper.
+Pages read from images: printed pp. 343-366 (leaves 349-372), all by eye from the page images; the range ends with Letter CCCCLV (heading on p. 364), which ran onto p. 366 (leaf 372). Letter CCCCLVI, whose heading falls on p. 366, is outside this range.
 
-Uncertain readings and oddities:
-1. Letter 447, pp. 350-351: p. 350 ends with the two lines of verse and p. 351 opens mid-sentence with "et voilà tout." I see no text between them (blank space below the verses on p. 350). Probably an editorial cut or a lost line; I have marked the gap in brackets.
-2. Letter 445: the signed/attributed voices are mixed (duchesse dictating, then the abbé writing); the switch of speaker around "J'ai lu la réponse d'un ami de Voltaire" and "mon Grammont" is my inference, not marked in print.
-3. Letter 449 is headed "A M. CRAUFURT" (spelled so on p. 354); I keep the printed form.
-4. Letter 446: "notre incomparable" and "la petite sainte" are not identified by the editor in this range; "[unidentified]". "rogatons" translated as "odds and ends".
-5. Letter 454, p. 364: "souliers brodés de cara" -- "cara" read from the image, meaning unclear (not identified); marked [?].
-6. Letter 454: the numbering of notes [2] and [3] is mine; the printed notes read "La princesse de Beauvau" (on "dominante", p. 363) and "Du Barry" (on "madame la comtesse", p. 364). In letter 455 I renumbered the p. 365-366 notes 1-4.
-7. Letter 448: "dix-sept, c'est-à-dire quinze" is as printed (abbé's joke on counting). The footnote on Gleichen belongs to "ici" (p. 353).
-8. Letter 449: the sentence "Aujourd'hui était le jour que j'aurais dû recevoir une lettre de M. Walpole" and the news of the nephew's death via "M. Saint-Paul" are as printed.
+Second pass: 23 Dec 2026, pages 343-366 compared with images. First and last letters complete (CCCCXLIV opens p. 343 and CCCCXLV follows on p. 345 with nothing missing; CCCCLV ends on p. 366 before CCCCLVI). Letter numbers 444-455 consecutive, none missing. 4 corrections:
+1. Letter 447: the "apparent gap" between pp. 350 and 351 does not exist. "et voilà tout" completes the sentence "il y a deux jolis vers: [verse] et voilà tout". Gap marker removed.
+2. Letter 450: the du Bucq footnote was numbered [1], clashing with the Toulouse [1]; renumbered [4] in text and notes.
+3. Letter 452: "le plus galant homme du monde" was "most gallant man"; it means a man of honour, now "most honourable man (galant homme)".
+4. Letter 455, note on p. 365: "il s'en faut que la comparaison ait été à l'avantage du second" is "far from being the case that it was to the advantage of the second", not "far from certain".
+Everything else matched the images (no omissions, additions, wrong dates or speakers found).
+
+Remaining uncertain readings:
+1. Letter 445: the switch from the duchesse dictating to the abbé writing "on his own account" is not marked in print; the speaker of the last three paragraphs (from "J'ai lu la réponse d'un ami de Voltaire") is my inference. "Mon Grammont" and the cheese could equally be the duchesse's.
+2. Letter 449 is headed "A M. CRAUFURT" as printed (p. 354).
+3. Letter 446: "notre incomparable" and "la petite sainte" are not identified by the editor in this range. "rogatons" rendered "odds and ends".
+4. Letter 454, p. 364: "souliers brodés de cara" -- "cara" is clear in the image but its meaning is not; marked [?].
+5. Letters 448, 454, 455: the editor's footnote numbers restart per page; numbering here is mine. Letter 448 "dix-sept, c'est-à-dire quinze" is as printed (the abbé's counting joke).
+6. Letter 450: "barbouillerai" rendered "mumble"; "supplice" rendered "torment".
 
 Nothing was unreadable.
 
