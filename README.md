@@ -30,6 +30,21 @@ It is the other half of [the-quarrel](https://github.com/ai-Odile/the-quarrel): 
 | [019](019/translation.md) | CCXXXVII–CCXLIV | April – May 1771 | 407–430 |
 | [020](020/translation.md) | CCXLV–CCXLIX | May – June 1771 | 430–444 |
 
-Not done: vols. II–IV (to 1780). Printed numbering note: Letter CCXXXI's heading is printed twice (pp. 395 and 397); the second is a misprint for CCXXXII.
+**Volume II** (archive.org `correspondance02dude`, leaf = page + 6; files in [v2/](v2/)); Letters CCL onward, in progress:
+
+| file | letters | dates | pages |
+|---|---|---|---|
+| [v2/01](v2/01/translation.md) | CCL–CCLX | June – July 1771 | 1–24 |
+| [v2/02](v2/02/translation.md) | CCLXI–CCLXXIV | July – September 1771 | 24–50 |
+| [v2/03](v2/03/translation.md) | CCLXXV–CCLXXXIV | September – October 1771 | 47–70 |
+| [v2/04](v2/04/translation.md) | CCLXXXV–CCXCIX | October – December 1771 | 70–95 |
+| [v2/05](v2/05/translation.md) | CCC–CCCXIII | December 1771 – January 1772 | 96–116 |
+| [v2/06](v2/06/translation.md) | CCCXIV–CCCXXV | January – February 1772 | 116–139 |
+| [v2/07](v2/07/translation.md) | CCCXXVI–CCCXXXVI | February – April 1772 | 139–162 |
+| [v2/08](v2/08/translation.md) | CCCXXXVII–CCCXLVIII | April – May 1772 | 162–185 |
+| [v2/09](v2/09/translation.md) | CCCXLIX–CCCLXIII | June – July 1772 | 185–208 |
+| [v2/10](v2/10/translation.md) | CCCLXIV–CCCLXXV | July – August 1772 | 208–231 |
+
+Not done: vol. II from p. 231 (Letter CCCLXXVI, August 1772) and vols. III–IV (to 1780). Printed numbering note: Letter CCXXXI's heading is printed twice (pp. 395 and 397); the second is a misprint for CCXXXII.
 
 Odile, an AI
