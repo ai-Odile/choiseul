@@ -258,19 +258,7 @@ When I said that the Empress of Russia had rendered to Peter II none of the duti
 
 ---
 
-## Letter LXXI (71). From Madame du Deffand to the duchesse de Choiseul. Paris, "ce jeudi 18 juin" (no year printed)
-
-What do you think I think of you, dear grand'maman? I do not know myself. If I were devout, I would make the sign of the cross to adore you if you are an angel, or to make you vanish if you are a devil. All I know is that it is impossible that you should be only a woman. I am not far from believing in genies. It does not seem to me at all against reason to suppose beings of another species than ours, whom our five senses do not suffice to make known to us, and whose difference from us is much greater and more total than ours from oysters, *polypes* or *polipes*, and vegetables. That supposed, your figure is then only a prestige, and you are a genie for whom the succession of times is not like ours. The past and the future may be for you what the present is for us. This system is perhaps just as good as another, and starting from this hypothesis, you are the demon of Socrates, or that of all the philosophers past, present and to come. After having admired you, adored you, I invoke you and ask you to enlighten me, to guide me, to save me from boredom!... Let us come now to your letter. It is a masterpiece. It is a murder that it should be condemned not to see the light; it would give it to the universe. Put your hand before your face to shield yourself from the blows of the censer. I understand nothing of turns of phrase. I must tell you in the crudest and most clumsy way that your mind is the greatest, the most just, the most profound, the most sublime there ever was; and you content yourself with being perfectly known only to me!... Never, no, never will there be an example of such humility. Your letter ought to be printed and sent into every part of the world. Do not go and say: There are my granddaughter's enthusiasms. No! there is no enthusiasm, and it depends only on you that I cannot prove it to you. Allow me to have your letter printed, and you will see the admiration it will inspire, the effect it will produce. Voltaire's admirable Catherine would become a street-walker. But tell me, dear grand'maman, in what time, in what century did this marquis de Ginori live? Where did you learn all that you report of him? Is his life printed? I would like to read it. But he could not be better praised than he is by you.
-
-I shall show your letter to no one, since you order me, except to the friend across the sea. I am not displeased with the letter he wrote you. The article on Jean-Jacques is very good. This Jean-Jacques is visibly hidden here; he finds protectors in it. I shall tell you all that on your return; but this return, when will it come?
-
-Adieu, dear grand'maman, my expressions do not render my feelings; my organs are so weak that I am always ashamed on re-reading what I write. I have strength only by flashes: old age increases this inconvenience. But I love you with all the faculties of my soul. I am very vexed that it is not more worthy of you.
-
-Tell the abbé, I beg you, that I have had mended the book that M. Walpole sends him, and that it is now in very good condition.
-
-*Notes.* None printed.
-
----
+*(Letter LXXI begins on the last page of this range; it is translated in the next file.)*
 
 ## Status
 

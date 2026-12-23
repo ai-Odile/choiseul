@@ -8,13 +8,7 @@ Context (only what the letters and notes say): Du Deffand writes from Paris, the
 
 ---
 
-## Letter LXXX (LXXX → 80). From the duchesse de Choiseul to Madame du Deffand. At Chantilly, 11 August 1767
-
-You see well, my dear child, that I am no longer at Compiègne, since I find the moment to write to you. It is not that I am not still in the crowd here; but in the crowd away from one's own house one can sometimes be alone; my first thought and my first moment are for you. I have been so vexed for a month at being unable to answer a single one of your letters that I want to make up for it. But I have not one of them here, of those charming letters, to each of which I had something particular to answer. All that is left to me is the general impression of pleasure, and almost no precise idea. You will only know that the sect of idolaters is growing, and that it must be, for the master is the first to burn incense to the idol that he has been forced to raise. Vanity is the greatest dupe of all the passions. There is none that is so mistaken in its means. Why is that?... It is that instinct guides the others, and reflection leads this one astray. What is instinct? It is the direct operation of the affection of the moment. If vanity is not directed by instinct, then it is not the fruit of an affection, still less of a feeling; it is consequently not a passion at all. No, never; it is the *reflection* of all that, and the mirror is not always true!... If you understand all this gibberish, my dear child, you will be cleverer than I.
-
-What luck! Rummaging in my room I find a letter of yours that nobody had mentioned to me, and which had fallen in there as if from the sky. You see well that in the middle of all this *brouhaha* I have no need of you making me remember you in order to think of you, and that I do not at all get used to forgetting you. One must begin by doing what one will one day have to get used to, and I have never begun to forget you.
-
----
+*(Letter LXXX begins on the last page of this range; it is translated in the next file.)*
 
 ## Letter LXXXI (LXXXI → 81). From Madame du Deffand to the duchesse de Choiseul. "Ce jeudi, ... août 1767" (day of month left blank as printed)
 
